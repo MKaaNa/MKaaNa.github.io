@@ -185,14 +185,6 @@ const languages = {
         feature2: "İşlemsel veri tutarlılığı"
       },
       backend: "Backend",
-      gateway: {
-        title: "API Gateway",
-        description: "Spring Cloud Gateway ile geliştirilmiş, merkezi kimlik doğrulama, yönlendirme ve tenant bazlı erişim kontrolü sağlayan API Gateway. Mikroservis mimarisinde tüm servislere tek giriş noktası.",
-        feature1: "Merkezi kimlik doğrulama",
-        feature2: "JWT doğrulaması",
-        feature3: "Tenant bazlı yönlendirme",
-        feature4: "Servis yönlendirme katmanı"
-      },
       mobile: "Mobil",
       puzzle: {
         title: "Puzzle Master",
@@ -497,14 +489,6 @@ const languages = {
         feature2: "Transactional data consistency"
       },
       backend: "Backend",
-      gateway: {
-        title: "API Gateway",
-        description: "An API Gateway built with Spring Cloud Gateway, providing centralized authentication, routing and tenant-based access control. A single entry point for all services in a microservice architecture.",
-        feature1: "Centralized authentication",
-        feature2: "JWT validation",
-        feature3: "Tenant-based routing",
-        feature4: "Service routing layer"
-      },
       mobile: "Mobile",
       puzzle: {
         title: "Puzzle Master",
