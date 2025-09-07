@@ -1,0 +1,139 @@
+/* ---------- Experience showcase ---------- */
+.career-visual { display: none; }
+@media (min-width: 1024px) {
+  .career .career-summary, .career .section-intro { display: none; }
+  .career .career-explorer, .career .career-explorer:has(.career-navigation:not([hidden])) { display: block; }
+  .career .career-navigation { position: static; padding: 0; }
+  .career .career-navigation::before, .career .career-navigation::after { display: none; }
+  .career .career-index { display: flex; gap: 8px; max-height: none; overflow: visible; padding: 4px 0; }
+  .career .career-role { position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; overflow: hidden; padding: 12px 6px 14px; border: 1px solid var(--chip-line); border-radius: 18px; background: var(--panel); text-align: center; transition: flex-grow .55s cubic-bezier(.16, 1, .3, 1), border-color .3s, background-color .3s, translate .3s; }
+  .career .career-role::before { display: none; }
+  .career .career-role::after { content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 3px; background: var(--brand); transform-origin: left; transform: scaleX(var(--tour, 0)); }
+  .career .career-role:hover { translate: 0 -4px; border-color: var(--brand); }
+  .career .career-role[aria-selected="true"] { flex-grow: 1.8; border-color: var(--brand); background: linear-gradient(180deg, color-mix(in srgb, var(--brand) 26%, var(--panel)), var(--panel)); box-shadow: 0 18px 44px -22px var(--brand); }
+  .career .career-role[aria-selected="true"]:not([style*="--tour"])::after { transform: scaleX(1); }
+  .career .career-role .company-tile { --company-tile-size: 52px; border-radius: 14px; background: #fff; box-shadow: none; }
+  .career .career-role-copy { max-width: 100%; font-size: .8125rem; line-height: 1.25; }
+  .career .career-role-title { display: none; }
+
+  .career .career-navigation:not([hidden]) + .career-stage { display: block; margin-top: 14px; }
+  .career .career-chapter { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 36px; min-height: 480px; padding: 34px; border: 1px solid color-mix(in srgb, var(--brand) 45%, var(--chip-line)); border-radius: 28px;
+    background: radial-gradient(80% 110% at 100% 0, color-mix(in srgb, var(--brand) 30%, transparent), transparent 65%), radial-gradient(60% 80% at 0 100%, color-mix(in srgb, var(--brand) 14%, transparent), transparent 70%), var(--panel);
+    box-shadow: 0 40px 90px -50px var(--brand); }
+  .career .career-chapter[hidden] { display: none; }
+  .career .career-watermark { display: none; }
+  .career .career-chapter-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 14px; }
+  .career .career-chapter-copy .row-description { display: none; }
+  .career .company-meta { order: -1; margin: 0; font-size: 1rem; }
+  .career .company-meta .company-link { font-size: clamp(2.2rem, 3.8vw, 3.4rem); font-weight: 800; letter-spacing: -.045em; line-height: 1.05; color: var(--text); }
+  .career .career-chapter-title { margin: 0; font-size: clamp(1.15rem, 1.7vw, 1.5rem); line-height: 1.25; color: color-mix(in srgb, var(--brand) 65%, var(--text)); }
+  .career .career-meta { order: -2; }
+  .career .career-impact { display: grid; gap: 10px; margin: 4px 0; padding: 0; border: 0; }
+  .career .career-impact li { padding: 0 0 0 22px; border: 0; font-size: 1.0625rem; font-weight: 600; line-height: 1.45; }
+  .career .career-impact li::before { content: ""; position: absolute; left: 0; top: .5em; width: 9px; height: 9px; border-radius: 3px; background: var(--brand); }
+
+  .career .career-visual { display: flex; flex-direction: column; justify-content: center; gap: 18px; margin: 0; padding: 26px; border-radius: 20px; border: 1px solid var(--line);
+    background: radial-gradient(circle, color-mix(in srgb, var(--text) 13%, transparent) 1px, transparent 1.5px) 0 0 / 22px 22px, color-mix(in srgb, var(--bg) 72%, transparent); }
+  .career-visual svg { display: block; width: 100%; max-height: 360px; overflow: visible; }
+  .career-visual .wire { fill: none; stroke: color-mix(in srgb, var(--brand) 38%, transparent); stroke-width: 2; }
+  .career-visual .pulse { fill: none; stroke: var(--brand); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 12 100; stroke-dashoffset: 12; animation: pulse-run 2.4s linear infinite; animation-delay: calc(var(--i) * .5s); filter: drop-shadow(0 0 6px var(--brand)); }
+  .career-visual .node { animation: node-in .6s cubic-bezier(.16, 1, .3, 1) both; animation-delay: calc(var(--i) * .07s); }
+  .career-visual rect { fill: var(--panel); stroke: color-mix(in srgb, var(--brand) 55%, transparent); stroke-width: 1.5; }
+  .career-visual .is-main rect { fill: color-mix(in srgb, var(--brand) 24%, var(--panel)); stroke: var(--brand); }
+  .career-visual text { fill: var(--text); font: 600 17px Inter, system-ui, sans-serif; text-anchor: middle; }
+  .career-visual figcaption { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .career-visual figcaption span { padding: 6px 12px; border-radius: 99px; background: color-mix(in srgb, var(--brand) 18%, transparent); font: 500 .75rem "JetBrains Mono", monospace; }
+  .career .career-chapter:not([hidden]) .career-chapter-copy > * { animation: role-in .6s cubic-bezier(.16, 1, .3, 1) both; }
+  .career .career-chapter-copy > :nth-child(3) { animation-delay: .08s; }
+  .career .career-chapter-copy > :nth-child(4) { animation-delay: .14s; }
+  .career .career-chapter-copy > :nth-child(5) { animation-delay: .2s; }
+  .career .career-footer { margin-top: 14px; }
+}
+@keyframes role-in { from { opacity: 0; translate: -28px 0; } to { opacity: 1; translate: 0 0; } }
+@keyframes node-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes pulse-run { to { stroke-dashoffset: -100; } }
+
+/* ---------- Contact: person on one side, message on the other, over a living glow ---------- */
+.contact { position: relative; isolation: isolate; overflow: hidden; }
+.contact::before { content: ""; position: absolute; z-index: -1; inset: -30%; pointer-events: none;
+  background: radial-gradient(30% 35% at 28% 40%, rgba(91, 140, 255, .28), transparent 70%), radial-gradient(28% 32% at 74% 62%, rgba(140, 92, 255, .22), transparent 70%);
+  animation: drift 14s ease-in-out infinite alternate; }
+@keyframes drift { to { transform: translate(7%, -5%) scale(1.1); } }
+.contact .composer-bar, .contact #contact-form .form-group.composer-recipient { display: none; }
+.contact .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; }
+.contact .contact-heading { grid-column: 1 / -1; text-align: center; }
+.contact .contact-heading .section-label { display: none; }
+.contact .contact-heading .section-title { margin: 0; padding-bottom: .08em; font-size: clamp(2.75rem, min(8.6vw, 13vh), 7.5rem); line-height: 1; letter-spacing: -.055em;
+  background: linear-gradient(100deg, var(--text) 20%, #7aa2ff 45%, #b18cff 60%, var(--text) 85%) 0 0 / 220% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sheen 7s ease-in-out infinite alternate; }
+@keyframes sheen { to { background-position: 100% 0; } }
+.contact .contact-description { max-width: 62ch; margin: 8px auto 0; }
+.contact .contact-details { display: flex; flex-direction: column; justify-content: flex-end; gap: 12px; min-width: 0; min-height: 440px; padding: 22px; border: 1px solid var(--chip-line); border-radius: 26px; overflow: hidden; color: #eef2fc;
+  background: linear-gradient(180deg, transparent 30%, rgba(5, 9, 20, .72) 62%, #050914 92%), url("assets/images/kaan-portrait.webp") center top / cover #0a1226; }
+.contact .contact-person strong { display: block; font-size: 1.6rem; letter-spacing: -.03em; }
+.contact .contact-person span { color: #b9c5e4; font-size: .9375rem; }
+.contact .email-actions { justify-content: flex-start; margin: 0; }
+.contact .contact-email { font-size: clamp(1.05rem, 1.8vw, 1.5rem); font-weight: 700; overflow-wrap: anywhere; color: #9dbbff; }
+.contact .email-actions button { color: #eef2fc; }
+.contact .contact-channels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: 100%; max-width: none; margin: 0; border: 0; }
+.contact .contact-channels li { border: 0; }
+.contact .contact-channels a { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 4px; border: 1px solid rgba(160, 185, 255, .25); border-radius: 14px; background: rgba(12, 20, 44, .72); color: #eef2fc; font-size: .75rem; transition: translate .3s, background-color .3s, border-color .3s; }
+.contact .contact-channels a:is(:hover, :focus-visible) { translate: 0 -5px; border-color: #7aa2ff; background: #1d3270; }
+.contact .contact-channels :is(.channel-handle, .arrow) { display: none; }
+.contact .contact-channels i, .contact .contact-channels svg { font-size: 1.25rem; }
+.contact .contact-meta { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; color: #b9c5e4; font-size: .8125rem; }
+.contact .form-card { position: relative; display: flex; flex-direction: column; gap: 16px; min-width: 0; padding: 26px; border-radius: 26px; background: color-mix(in srgb, var(--panel) 88%, transparent); }
+.contact .form-card::before { content: ""; position: absolute; inset: 0; padding: 1.5px; border-radius: inherit; pointer-events: none;
+  background: conic-gradient(from var(--spin), transparent 0 55%, #5b8cff 72%, #b18cff 82%, transparent 95%), var(--chip-line);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: spin-edge 6s linear infinite; }
+@property --spin { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes spin-edge { to { --spin: 360deg; } }
+.contact .topic-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.contact .topic-chips button { padding: 9px 16px; border: 1px solid var(--chip-line); border-radius: 99px; background: none; color: var(--text); font: 600 .8125rem Inter, sans-serif; cursor: pointer; transition: background-color .25s, border-color .25s, translate .25s; }
+.contact .topic-chips button:hover { translate: 0 -2px; border-color: var(--accent); }
+.contact .topic-chips button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: #050914; }
+.contact #contact-form { display: grid; flex: 1; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; gap: 14px; width: 100%; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; overflow: visible; }
+.contact #contact-form .form-group { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 6px; margin: 0; padding: 0; border: 0; }
+.contact #contact-form .form-group:has(#subject), .contact #contact-form .composer-message { grid-column: 1 / -1; }
+.contact #contact-form :is(input, textarea) { width: 100%; padding: 13px 16px; border: 1px solid var(--chip-line); border-radius: 12px; background: color-mix(in srgb, var(--bg) 75%, transparent); transition: border-color .25s, box-shadow .25s; }
+.contact #contact-form :is(input, textarea):focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 25%, transparent); }
+.contact #contact-form textarea { min-height: 96px; }
+.contact .composer-footer { grid-column: 1 / -1; display: grid; gap: 8px; margin: 0; padding: 0; border: 0; }
+.contact #submit-btn { width: 100%; justify-content: center; padding-block: 15px; background: linear-gradient(100deg, #5b8cff, #8a6bff); border: 0; color: #fff; }
+@media (min-width: 1024px) {
+  .contact .contact-layout { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); align-items: stretch; max-width: 1040px; }
+}
+@media (max-width: 639px) {
+  .contact #contact-form { grid-template-columns: minmax(0, 1fr); }
+  .contact .form-card { padding: 18px; }
+}
+
+.project-thumbnail img[src*="/art-"] { object-position: center; }
+
+/* STM's mark is white, so it needs a dark tile; bullet markers need a positioned parent */
+.career #career-tab-stm .company-tile { background: #14224a; }
+.career .career-impact li { position: relative; }
+
+/* Short laptop screens: tighten spacing so the pages are not scaled down so much */
+@media (min-width: 1024px) and (max-height: 820px) {
+  html.paged .career .section-label, html.paged .career .career-footer, html.paged .contact .contact-description { display: none; }
+  html.paged .career .section-title { margin-block: 0 8px; font-size: 1.75rem; }
+  html.paged .career .career-role { flex-direction: row; justify-content: center; gap: 8px; padding: 8px 6px 10px; }
+  html.paged .career .career-role .company-tile { --company-tile-size: 34px; border-radius: 9px; }
+  html.paged .career .career-role:not([aria-selected="true"]) .career-role-copy { display: none; }
+  html.paged .career .career-chapter { min-height: 0; padding: 22px; }
+  html.paged .career .career-chapter-copy { gap: 10px; }
+  html.paged .career .career-visual { padding: 16px; gap: 10px; }
+  html.paged .career-visual svg { max-height: 300px; }
+  html.paged .contact .contact-heading .section-title { font-size: 3rem; }
+  html.paged .contact .contact-layout { gap: 10px 20px; }
+  html.paged .contact .contact-details { min-height: 0; padding: 16px; gap: 8px; }
+  html.paged .contact .form-card { padding: 18px; gap: 10px; }
+  html.paged .contact #contact-form { gap: 8px; }
+  html.paged .contact #contact-form :is(input, textarea) { padding-block: 8px; }
+  html.paged .contact #contact-form textarea { min-height: 64px; height: 64px; }
+  html.paged .contact #submit-btn { padding-block: 10px; }
+}
+
+/* Drawn covers are labelled so nobody takes them for screenshots */
+.project-thumbnail:has(img[src*="/art-"])::after { content: "Temsili görsel"; position: absolute; z-index: 2; left: 12px; bottom: 12px; padding: 5px 10px; border-radius: 99px; background: rgba(5, 9, 20, .78); color: #eef2fc; font: 500 .6875rem "JetBrains Mono", monospace; }
+html[lang^="en"] .project-thumbnail:has(img[src*="/art-"])::after { content: "Illustration"; }

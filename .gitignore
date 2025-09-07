@@ -1,0 +1,9 @@
+# Backup files
+index_backup.html
+
+# Local workspace
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db

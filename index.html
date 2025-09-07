@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Musa Kaan Altın | Java Backend Developer | Spring Boot | Microservices</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Musa Kaan Altın - Java Backend Developer. Başarı Mobile'da Backend Geliştirici. Spring Boot, Spring Security, Microservices, JWT, REST API, Redis. FinTech & kurumsal sistemler. Ankara, Türkiye.">
+  <meta name="keywords" content="java backend developer, spring boot, spring security, microservices, JWT, REST API, redis, docker, postgresql, software developer, musa kaan altın, ankara, fintech">
+  <meta name="author" content="Musa Kaan Altın">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="Turkish">
+  
+  <!-- Open Graph Meta Tags (Facebook, LinkedIn) -->
+  <meta property="og:title" content="Musa Kaan Altın | Java Backend Developer | Spring Boot | Microservices">
+  <meta property="og:description" content="Java Backend Developer at Başarı Mobile. Spring Boot, Spring Security, Microservices, JWT, REST API. FinTech & enterprise systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mkaana.github.io">
+  <meta property="og:image" content="https://mkaana.github.io/assets/images/og-image.jpg?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Musa Kaan Altın - Java Backend Developer Portfolio">
+  <meta property="og:site_name" content="Musa Kaan Altın Portfolio">
+  <meta property="og:locale" content="tr_TR">
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Musa Kaan Altın | Java Backend Developer | Spring Boot | Microservices">
+  <meta name="twitter:description" content="Java Backend Developer at Başarı Mobile. Spring Boot, Microservices, JWT, Spring Security. Building secure FinTech systems.">
+  <meta name="twitter:image" content="https://mkaana.github.io/assets/images/og-image.jpg?v=2">
+  <meta name="twitter:creator" content="@mkaanaltin">
+  
+  <!-- Additional SEO Tags -->
+  <meta name="theme-color" content="#00e5ff">
+  <meta name="msapplication-TileColor" content="#00e5ff">
+  <link rel="canonical" href="https://mkaana.github.io">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="./favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/images/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/images/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./assets/images/android-chrome-512x512.png">
+  <link rel="manifest" href="./site.webmanifest">
+  
+  <link rel="stylesheet" href="style.css?v=20261207-v43" />
+  <link rel="stylesheet" href="pages.css?v=20261207-v43" />
+  <link rel="stylesheet" href="showcase.css?v=20261207-v44" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" as="style">
+  <link rel="preload" href="style.css?v=20261207-v43" as="style">
+  <link rel="preload" href="languages.js?v=20261207-v43" as="script">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+
+  <!-- Google Analytics 4 (ücretsiz; backend gerekmez). GA4 > Yönetim > Veri akışları > Web > Ölçüm kimliği -->
+  <script>
+    window.GA4_MEASUREMENT_ID = 'G-77XVV8S40K';
+  </script>
+  <script>
+    (function () {
+      var TRACKING_QUERY_KEYS = [
+        'utm_source',
+        'utm_medium',
+        'utm_campaign',
+        'utm_term',
+        'utm_content',
+        'utm_id',
+        'utm_source_platform',
+        'utm_creative_format',
+        'utm_marketing_tactic',
+        'gclid',
+        'fbclid',
+        'msclkid'
+      ];
+
+      function truncate(value, maxLength) {
+        if (typeof value !== 'string') return '';
+        return value.substring(0, maxLength);
+      }
+
+      function stripTrackingParamsFromUrl() {
+        try {
+          var url = new URL(window.location.href);
+          var hasTrackingParams = false;
+
+          TRACKING_QUERY_KEYS.forEach(function (key) {
+            if (url.searchParams.has(key)) {
+              url.searchParams.delete(key);
+              hasTrackingParams = true;
+            }
+          });
+
+          if (!hasTrackingParams) return;
+
+          var cleanQuery = url.searchParams.toString();
+          var cleanUrl = url.pathname + (cleanQuery ? '?' + cleanQuery : '') + url.hash;
+          history.replaceState(null, '', cleanUrl);
+        } catch (e) {}
+      }
+
+      function extractLinkedInJobId(referrerUrl) {
+        try {
+          var url = new URL(referrerUrl);
+          if (!url.hostname || url.hostname.indexOf('linkedin.com') === -1) return '';
+          var queryJobId = url.searchParams.get('jk');
+          if (queryJobId) return queryJobId;
+          var match = url.pathname.match(/\/jobs\/view\/([^\/?#]+)/i);
+          return match && match[1] ? match[1] : '';
+        } catch (e) {
+          return '';
+        }
+      }
+
+      function getTrafficContext() {
+        var params = new URLSearchParams(window.location.search);
+        var referrer = document.referrer || '';
+        var safeReferrer = '';
+        var referrerHost = '';
+
+        if (referrer && referrer.indexOf(window.location.hostname) === -1) {
+          safeReferrer = truncate(referrer, 500);
+          try {
+            referrerHost = truncate(new URL(referrer).hostname, 100);
+          } catch (e) {
+            referrerHost = '';
+          }
+        }
+
+        var context = {
+          referrer: safeReferrer,
+          referrerHost: referrerHost,
+          linkedInJobId: truncate(extractLinkedInJobId(referrer), 64),
+          utm_source: truncate(params.get('utm_source') || '', 100),
+          utm_medium: truncate(params.get('utm_medium') || '', 100),
+          utm_campaign: truncate(params.get('utm_campaign') || '', 100),
+          utm_term: truncate(params.get('utm_term') || '', 100),
+          utm_content: truncate(params.get('utm_content') || '', 100)
+        };
+
+        context.trafficType = context.linkedInJobId
+          ? 'linkedin_job'
+          : (context.referrerHost ? 'referrer' : 'direct');
+
+        return context;
+      }
+
+      function getTrafficSourceLabel(trafficType) {
+        if (trafficType === 'linkedin_job') return 'LinkedIn Job Post';
+        if (trafficType === 'referrer') return 'Referral Website';
+        return 'Direct Visit';
+      }
+
+      var id = (window.GA4_MEASUREMENT_ID || '').trim();
+      var traffic = getTrafficContext();
+      window.GA4_TRAFFIC_CONTEXT = traffic;
+
+      // Takip parametrelerini sayfa yüklendikten hemen sonra URL'den gizle.
+      stripTrackingParamsFromUrl();
+
+      if (!/^G-[A-Z0-9]+$/i.test(id)) return;
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+
+      var config = {
+        send_page_view: false
+      };
+      if (traffic.referrer) config.page_referrer = traffic.referrer;
+
+      gtag('config', id, config);
+      gtag('set', 'user_properties', {
+        traffic_type: traffic.trafficType,
+        traffic_source_label: getTrafficSourceLabel(traffic.trafficType),
+        initial_referrer_host: traffic.referrerHost || '(direct)',
+        referrer_domain: traffic.referrerHost || '(direct)',
+        linkedin_job_id: traffic.linkedInJobId || '',
+        linkedin_job_post_id: traffic.linkedInJobId || '',
+        initial_utm_source: traffic.utm_source || '(not set)',
+        initial_utm_medium: traffic.utm_medium || '(not set)',
+        initial_utm_campaign: traffic.utm_campaign || '(not set)',
+        first_source: traffic.utm_source || '(direct)',
+        first_medium: traffic.utm_medium || '(none)',
+        first_campaign: traffic.utm_campaign || '(not set)'
+      });
+      gtag('event', 'page_view', {
+        page_title: document.title,
+        page_location: window.location.href,
+        page_path: window.location.pathname + window.location.search + window.location.hash,
+        page_referrer: traffic.referrer || undefined,
+        traffic_type: traffic.trafficType,
+        traffic_source_label: getTrafficSourceLabel(traffic.trafficType),
+        page_referrer_host: traffic.referrerHost || '(direct)',
+        referrer_domain: traffic.referrerHost || '(direct)',
+        linkedin_job_id: traffic.linkedInJobId || undefined,
+        linkedin_job_post_id: traffic.linkedInJobId || undefined,
+        campaign_source: traffic.utm_source || undefined,
+        campaign_medium: traffic.utm_medium || undefined,
+        campaign_name: traffic.utm_campaign || undefined,
+        campaign_term: traffic.utm_term || undefined,
+        campaign_content: traffic.utm_content || undefined
+      });
+
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+      document.head.appendChild(s);
+    })();
+  </script>
+  
+  <!-- Counter.dev Analytics -->
+  <script src="https://cdn.counter.dev/script.js"
+          data-id="35f3b64e-642b-4aa3-8c64-8a2ab6d9e41f"
+          data-utcoffset="3"
+          defer></script>
+  
+  <!-- Advanced Portfolio Analytics -->
+  <script src="visitor-analytics.js" defer></script>
+  
+  <!-- Language Support -->
+  <script src="languages.js?v=20261207-v43" defer></script>
+  
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Musa Kaan Altın",
+    "jobTitle": "Java Backend Developer",
+    "description": "Java tabanlı kurumsal sistemlerde güvenli backend servisleri, mikroservisler, JWT, Spring Security, REST API geliştirme",
+    "url": "https://mkaana.github.io",
+    "image": "https://mkaana.github.io/assets/images/kaan-portrait.webp",
+    "sameAs": [
+      "https://github.com/MKaaNa",
+      "https://linkedin.com/in/mkaana/",
+      "https://medium.com/@mkaanaltin"
+    ],
+    "email": "mkaanaltin@gmail.com",
+    "knowsAbout": [
+      "Java",
+      "Spring Boot",
+      "Vue",
+      "Angular",
+      "React",
+      "Microservices",
+      "JWT",
+      "PostgreSQL",
+      "RESTful API"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Başarı Mobile"
+    },
+    "workLocation": {
+      "@type": "Place",
+      "name": "Ankara, Turkey"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link"><span data-lang="hero.skip">Ana içeriğe geç</span></a>
+  <header class="site-header">
+    <div class="nav-bar container">
+      <a href="#giris" class="brand"><span class="brand-tile" aria-hidden="true">MK</span><span data-lang="hero.name">Musa Kaan Altın</span></a>
+      <nav class="section-nav" id="desktop-menu" aria-label="Ana navigasyon" data-lang-label="nav.label">
+        <ul>
+          <li><a href="#hakkimda"><span data-lang="nav.about">Hakkımda</span></a></li>
+          <li><a href="#kariyer"><span data-lang="nav.career">Deneyim</span></a></li>
+          <li><a href="#projeler"><span data-lang="nav.projects">Projeler</span></a></li>
+          <li><a href="#yetenekler"><span data-lang="nav.skills">Yetenekler</span></a></li>
+          <li><a href="#yazilar"><span data-lang="nav.blog">Yazılar</span></a></li>
+          <li><a href="#iletisim"><span data-lang="nav.contact">İletişim</span></a></li>
+        </ul>
+      </nav>
+      <div class="preferences">
+        <div class="language-switcher" role="group" aria-label="Dil seçenekleri" data-lang-label="nav.language">
+          <button type="button" data-lang-switch="tr" lang="tr" aria-label="Türkçe" aria-pressed="true">TR</button>
+          <button type="button" data-lang-switch="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-button theme-toggle" id="theme-toggle" aria-label="Açık Temaya Geç"><span class="theme-symbol" aria-hidden="true"></span></button>
+      </div>
+      <button class="icon-button menu-toggle" type="button" aria-label="Mobil menü" data-lang-label="nav.menu" aria-controls="mobile-menu" aria-expanded="false"><span aria-hidden="true"></span></button>
+    </div>
+    <nav class="section-nav section-nav--mobile" id="mobile-menu" aria-label="Ana navigasyon" data-lang-label="nav.label" hidden>
+      <ul>
+        <li><a href="#hakkimda"><span data-lang="nav.about">Hakkımda</span></a></li>
+        <li><a href="#kariyer"><span data-lang="nav.career">Deneyim</span></a></li>
+        <li><a href="#projeler"><span data-lang="nav.projects">Projeler</span></a></li>
+        <li><a href="#yetenekler"><span data-lang="nav.skills">Yetenekler</span></a></li>
+        <li><a href="#yazilar"><span data-lang="nav.blog">Yazılar</span></a></li>
+        <li><a href="#iletisim"><span data-lang="nav.contact">İletişim</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" id="giris" aria-labelledby="hero-title" tabindex="-1">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="availability" hidden><span class="status-dot" aria-hidden="true"></span><span data-lang="hero.availability">Yeni fırsatlara açık</span></p>
+          <p class="hero-role" lang="en">Java Backend Developer</p>
+          <h1 id="hero-title">Musa Kaan <span>Altın</span></h1>
+          <p class="hero-stack mono" lang="en">Spring Boot · Microservices · Spring Security · REST</p>
+          <p class="hero-pitch" data-lang="hero.description">Güvenli mikroservisler ve FinTech sistemleri geliştiriyorum. Spring Boot, Spring Security, JWT ve REST API ile ölçeklenebilir kurumsal çözümler üretiyorum.</p>
+          <div class="hero-actions">
+            <a href="#projeler" class="button button--primary"><span data-lang="hero.viewProjects">Projelerimi gör</span></a>
+            <a href="assets/docs/CV_Musa_Kaan_Altin_TR.pdf" download="CV_Musa_Kaan_Altin_TR.pdf" data-cv class="button button--secondary"><span data-lang="hero.downloadCV">CV İndir</span><span class="arrow" aria-hidden="true">⤓</span></a>
+            <a href="#iletisim" class="text-link"><span data-lang="hero.contactMe">İletişime geç</span></a>
+          </div>
+          <ul class="hero-meta">
+            <li data-lang="contact.values.location">Ankara, Türkiye</li>
+            <li data-lang="hero.experience">20+ ay deneyim</li>
+            <li data-lang="hero.companies">7 şirket</li>
+          </ul>
+          <div class="hero-companies">
+            <p class="hero-companies-label" id="hero-companies-label" data-lang="hero.companyStrip">Deneyim kazandığım şirketler</p>
+            <ul class="hero-logos" aria-labelledby="hero-companies-label">
+              <li><img src="assets/images/companies/basari-mobile.png" alt="Başarı Mobile"></li>
+              <li><img src="assets/images/companies/fdn-soft.png" alt="FDN Soft"></li>
+              <li><img src="assets/images/companies/ziraat-teknoloji.png" alt="Ziraat Teknoloji"></li>
+              <li><img src="assets/images/companies/stm.webp" alt="STM"></li>
+              <li><img src="assets/images/companies/mobiliz.png" alt="Mobiliz"></li>
+              <li><img src="assets/images/companies/crypttech.svg" alt="Crypttech"></li>
+              <li><img src="assets/images/companies/karel.svg" alt="Karel"></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <picture class="hero-portrait">
+        <source media="(width < 700px)" srcset="assets/images/kaan-portrait-560.webp" width="560" height="834">
+        <img src="assets/images/kaan-portrait.webp" width="848" height="1264" alt="Musa Kaan Altın" fetchpriority="high">
+      </picture>
+      <a href="#hakkimda" class="scroll-cue"><span class="scroll-mouse" aria-hidden="true"></span><span data-lang="hero.scroll">Aşağı kaydır</span></a>
+    </section>
+
+    <section class="section about" id="hakkimda" aria-labelledby="hakkimda-title" tabindex="-1">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label" data-lang="about.title">Hakkımda</p>
+          <h2 class="section-title" id="hakkimda-title" data-lang="about.heading">Güvenli backend sistemleri kuruyor, her projede biraz daha derine iniyorum.</h2>
+          <p class="about-lead" data-lang="hero.value">Spring Boot ve mikroservislerle güvenli, ölçeklenebilir backend sistemleri geliştiriyorum.</p>
+        </div>
+        <div class="about-copy">
+          <p data-lang-rich="about.intro1">Merhaba, ben Kaan. Bilgisayar Mühendisliği mezunuyum. Java tabanlı kurumsal sistemlerde üretim ortamı deneyimine sahip bir Backend Geliştirici olarak çalışıyorum. Şu anda <strong>Başarı Mobile</strong>'da <strong>Spring Boot</strong> ve <strong>mikroservis</strong> mimarisiyle güvenli backend servisleri geliştiriyorum.</p>
+          <p data-lang-rich="about.intro2">Güvenli backend servisleri, veri tutarlılığı, <strong>JWT</strong> tabanlı kimlik doğrulama ve yetkilendirme ile işlemsel sistemler üzerine çalıştım. Ziraat Teknoloji, FDN Soft, STM, Karel, Mobiliz ve Crypttech gibi firmalarda staj ve tam zamanlı deneyim edindim. <strong>FinTech</strong>, savunma sanayi ve <strong>IoT</strong> alanlarında uygulamalı tecrübe kazandım.</p>
+          <p data-lang-rich="about.intro3">Analitik düşünen, veriye dayalı problem çözmeyi benimseyen ve ekip içinde iş birliğiyle çalışmaya uyum sağlayan bir yapıya sahibim. <strong>Mikroservis</strong> mimarileri, <strong>FinTech</strong> çözümleri ve ölçeklenebilir kritik iş uygulamalarında sorumluluk alarak gelişmeyi hedefliyorum.</p>
+        </div>
+        <dl class="stats">
+          <div><dt data-lang="proof.experience">Ay deneyim</dt><dd>20+</dd></div>
+          <div><dt data-lang="proof.companies">Şirket</dt><dd>7</dd></div>
+          <div><dt data-lang="proof.sectors">Sektör</dt><dd>3</dd></div>
+        </dl>
+        <div class="about-notes">
+          <div><h3 data-lang="about.approach.title">Geliştirme Yaklaşımım</h3><p data-lang="about.approach.description">Temiz kod, tasarım desenleri, katmanlı mimari ve güvenli servis iletişimine dikkat ederim.</p></div>
+          <div><h3 data-lang="about.goal.title">Bir Sonraki Hedefim</h3><p data-lang="about.goal.description">Mikroservis mimarileri, FinTech çözümleri ve ölçeklenebilir kritik iş uygulamalarında sorumluluk almak.</p></div>
+          <ul class="about-details"><li><span data-lang="hero.meta.level">Junior</span></li><li><span data-lang="hero.meta.workType">Hibrit / Uzaktan</span></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section career" id="kariyer" aria-labelledby="kariyer-title" tabindex="-1">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label" data-lang="career.title">Deneyim</p>
+          <h2 class="section-title" id="kariyer-title" data-lang="career.heading">Gerçek sistemlerde öğrenerek</h2>
+        </div>
+        <p data-lang="career.subtitle" class="section-intro">Staj ve tam zamanlı deneyimle 7 farklı şirkette kazandığım profesyonel tecrübelerim</p>
+        <div class="career-summary">
+          <dl class="career-stats">
+            <div>
+              <dt data-lang="career.summary.experience">deneyim</dt>
+              <dd data-lang="career.summary.duration">20+ ay</dd>
+            </div>
+            <div>
+              <dt data-lang="career.summary.companies">şirket</dt>
+              <dd>7</dd>
+            </div>
+            <div>
+              <dt data-lang="career.summary.sectors">sektör</dt>
+              <dd>3</dd>
+            </div>
+          </dl>
+          <ul class="career-fields"><li><span data-lang="career.sector.fintech">FinTech</span></li><li><span data-lang="career.sector.defense">Savunma</span></li><li><span data-lang="career.summary.iot">IoT</span></li></ul>
+        </div>
+        <div class="career-explorer">
+          <div class="career-navigation" hidden>
+            <div class="career-index" role="group" data-lang-label="career.roles" aria-label="Kariyer rolleri">
+              <button class="career-role" type="button" id="career-tab-basari" aria-controls="experience-basari">
+                <span class="company-tile has-logo" aria-hidden="true"><img src="assets/images/companies/basari-mobile.png" width="36" height="36" alt="" decoding="async"><span hidden>BM</span></span>
+                <span class="career-role-copy">
+                  <span data-lang="career.basari.company">Başarı Mobile</span>
+                  <span class="career-role-title" data-lang="career.basari.shortPosition">Backend Geliştirici</span>
+                </span>
+                <span class="mono career-year">2025</span>
+              </button>
+              <button class="career-role" type="button" id="career-tab-fdn" aria-controls="experience-fdn">
+                <span class="company-tile has-logo" aria-hidden="true"><img src="assets/images/companies/fdn-soft.png" width="36" height="36" alt="" decoding="async"><span hidden>FDN</span></span>
+                <span class="career-role-copy">
+                  <span data-lang="career.fdn.company">FDN Soft</span>
+                  <span class="career-role-title" data-lang="career.fdn.position">Java Backend Geliştirici</span>
+                </span>
+                <span class="mono career-year">2025</span>
+              </button>
+              <button class="career-role" type="button" id="career-tab-ziraat1" aria-controls="experience-ziraat1">
+                <span class="company-tile has-logo" aria-hidden="true"><img src="assets/images/companies/ziraat-teknoloji.png" width="36" height="36" alt="" decoding="async"><span hidden>ZT</span></span>
+                <span class="career-role-copy">
+                  <span data-lang="career.ziraat1.company">Ziraat Teknoloji</span>
+                  <span class="career-role-title" data-lang="career.ziraat1.position">Full Stack Geliştirici Stajyeri</span>
+                </span>
+                <span class="mono career-year">2025</span>
+              </button>
+              <button class="career-role" type="button" id="career-tab-ziraat2" aria-controls="experience-ziraat2">
+                <span class="company-tile has-logo" aria-hidden="true"><img src="assets/images/companies/ziraat-teknoloji.png" width="36" height="36" alt="" decoding="async"><span hidden>ZT</span></span>
+                <span class="career-role-copy">
+                  <span data-lang="career.ziraat2.company">Ziraat Teknoloji</span>
+                  <span class="career-role-title" data-lang="career.ziraat2.position">Full Stack Geliştirici Stajyeri</span>
+                </span>
+                <span class="mono career-year">2024</span>
+              </button>
+              <button class="career-role" type="button" id="career-tab-stm" aria-controls="experience-stm">
+                <span class="company-tile has-logo" aria-hidden="true"><img src="assets/images/companies/stm.webp" width="36" height="36" alt="" decoding="async"><span hidden>STM</span></span>
+                <span class="career-role-copy">
+                  <span data-lang="career.stm.company">STM</span>
+                  <span class="career-role-title" data-lang="career.stm.position">Gömülü Yazılım Stajyeri</span>
+                </span>
+                <span class="mono career-year">2024</span>
+              </button>
+              <button class="career-role" type="button" id="career-tab-mobiliz" aria-controls="experience-mobiliz">
+                <span class="company-tile has-logo" aria-hidden="true"><img src="assets/images/companies/mobiliz.png" width="36" height="36" alt="" decoding="async"><span hidden>MBZ</span></span>
+                <span class="career-role-copy">
+                  <span data-lang="career.mobiliz.company">Mobiliz</span>
+                  <span class="career-role-title" data-lang="career.mobiliz.position">iOS Geliştirici Stajyeri</span>
+                </span>
+                <span class="mono career-year">2023</span>
+              </button>
+              <button class="career-role" type="button" id="career-tab-crypttech" aria-controls="experience-crypttech">
+                <span class="company-tile has-logo" aria-hidden="true"><img src="assets/images/companies/crypttech.svg" width="36" height="36" alt="" decoding="async"><span hidden>CT</span></span>
+                <span class="career-role-copy">
+                  <span data-lang="career.crypttech.company">Crypttech</span>
+                  <span class="career-role-title" data-lang="career.crypttech.position">Makine Öğrenmesi &amp; Yapay Zeka Stajyeri</span>
+                </span>
+                <span class="mono career-year">2023</span>
+              </button>
+              <button class="career-role" type="button" id="career-tab-karel" aria-controls="experience-karel">
+                <span class="company-tile has-logo" aria-hidden="true"><img src="assets/images/companies/karel.svg" width="36" height="36" alt="" decoding="async"><span hidden>KRL</span></span>
+                <span class="career-role-copy">
+                  <span data-lang="career.karel.company">Karel</span>
+                  <span class="career-role-title" data-lang="career.karel.position">Gömülü Yazılım Stajyeri</span>
+                </span>
+                <span class="mono career-year">2022</span>
+              </button>
+            </div>
+          </div>
+          <div class="career-stage">
+            <article class="career-chapter" id="experience-basari" data-sector="fintech" aria-labelledby="career-title-basari">
+              <img class="career-watermark" src="assets/images/companies/basari-mobile.png" width="220" height="220" alt="" loading="lazy" decoding="async">
+              <div class="career-chapter-copy">
+                <div class="career-meta">
+                  <p class="mono row-meta" data-lang="career.basari.date">Eki 2025 — Devam</p>
+                  <p class="current-role"><span class="status-dot" aria-hidden="true"></span><span data-lang="career.current">Güncel</span></p>
+                  <span class="career-type" data-lang="career.fullTime">Tam zamanlı</span>
+                  <span class="career-sector" data-lang="career.sector.fintech">FinTech</span>
+                </div>
+                <h3 class="career-chapter-title" id="career-title-basari" data-lang="career.basari.position">Yazılım Geliştirme Uzman Yardımcısı — Backend Geliştirici</h3>
+                <p class="company-meta"><a href="https://basari.com.tr/basarimobile/" class="company-link" target="_blank" rel="noopener noreferrer"><span data-lang="career.basari.company">Başarı Mobile</span> <span class="arrow arrow--up" aria-hidden="true">↗</span></a> <span aria-hidden="true">·</span> <span data-lang="career.ankara">Ankara</span></p>
+                <p data-lang="career.basari.description" class="row-description">Spring Cloud Gateway ile mikroservis mimarisinde merkezi API Gateway geliştirdim; JWT doğrulama, multi-tenant kontrolü ve backend servislerine routing süreçlerini yönettim. Production ortamında çalışan sistemlerde feature geliştirme, bugfix ve sistem kararlılığını artırmaya yönelik çalışmalar yürüttüm. Aktif olarak veri girişi olan canlı sistemlerde yazılım, arayüz geliştirme ile bugfix süreçlerinde görev alıyorum.</p>
+                <ul class="career-impact" role="list">
+                  <li data-lang="career.impact.gateway">Spring Cloud Gateway ile merkezi API Gateway</li>
+                  <li data-lang="career.impact.security">JWT doğrulama ve multi-tenant kontrolü</li>
+                  <li data-lang="career.impact.production">Production ortamında özellik geliştirme, hata düzeltme ve sistem kararlılığı</li>
+                </ul>
+                <ul class="chips" role="list">
+                  <li class="chip"><img src="assets/images/tech/java.svg" width="14" height="14" alt=""> Java</li>
+                  <li class="chip"><img src="assets/images/tech/spring.svg" width="14" height="14" alt=""> Spring Boot</li>
+                  <li class="chip"><img src="assets/images/tech/spring.svg" width="14" height="14" alt=""> Spring Cloud Gateway</li>
+                  <li class="chip"><img src="assets/images/tech/spring.svg" width="14" height="14" alt=""> Spring Security</li>
+                  <li class="chip">JWT</li>
+                  <li data-lang="career.microservices" class="chip">Mikroservisler</li>
+                  <li class="chip">REST API</li>
+                </ul>
+              </div>
+            </article>
+            <article class="career-chapter" id="experience-fdn" data-sector="backend" aria-labelledby="career-title-fdn">
+              <img class="career-watermark" src="assets/images/companies/fdn-soft.png" width="220" height="220" alt="" loading="lazy" decoding="async">
+              <div class="career-chapter-copy">
+                <div class="career-meta">
+                  <p class="mono row-meta" data-lang="career.fdn.date">Haz 2025 — Tem 2025</p>
+                  <span class="career-type" data-lang="career.fullTime">Tam zamanlı</span>
+                  <span class="career-sector" data-lang="career.sector.backend">Backend</span>
+                </div>
+                <h3 class="career-chapter-title" id="career-title-fdn" data-lang="career.fdn.position">Java Backend Geliştirici</h3>
+                <p class="company-meta"><a href="https://www.linkedin.com/company/fdn-soft" class="company-link" target="_blank" rel="noopener noreferrer"><span data-lang="career.fdn.company">FDN Soft</span> <span class="arrow arrow--up" aria-hidden="true">↗</span></a> <span aria-hidden="true">·</span> <span data-lang="career.ankara">Ankara</span></p>
+                <p data-lang="career.fdn.description" class="row-description">Yetkilendirme yapıları ve güvenli servis iletişimi içeren 1 adet Spring Boot mikroservisinde backend geliştirme süreçlerine katkı sağladım. Mevcut Java kodlarının düzenlenmesi, okunabilirliğinin artırılması ve sürdürülebilirliğinin iyileştirilmesi üzerine çalıştım.</p>
+                <ul class="career-impact" role="list">
+                  <li data-lang="career.fdn.impact1">Spring Boot mikroservisinde yetkilendirme ve güvenli servis iletişimi</li>
+                  <li data-lang="career.fdn.impact2">Okunabilirlik ve sürdürülebilirlik için Java kodunun düzenlenmesi</li>
+                </ul>
+                <ul class="chips" role="list">
+                  <li class="chip"><img src="assets/images/tech/java.svg" width="14" height="14" alt=""> Java</li>
+                  <li class="chip"><img src="assets/images/tech/spring.svg" width="14" height="14" alt=""> Spring Boot</li>
+                  <li data-lang="career.microservices" class="chip">Mikroservisler</li>
+                </ul>
+              </div>
+            </article>
+            <article class="career-chapter" id="experience-ziraat1" data-sector="fintech" aria-labelledby="career-title-ziraat1">
+              <img class="career-watermark" src="assets/images/companies/ziraat-teknoloji.png" width="220" height="220" alt="" loading="lazy" decoding="async">
+              <div class="career-chapter-copy">
+                <div class="career-meta">
+                  <p class="mono row-meta" data-lang="career.ziraat1.date">Oca 2025 — Haz 2025</p>
+                  <span class="career-type" data-lang="career.internship">Staj</span>
+                  <span class="career-sector" data-lang="career.sector.fintech">FinTech</span>
+                </div>
+                <h3 class="career-chapter-title" id="career-title-ziraat1" data-lang="career.ziraat1.position">Full Stack Geliştirici Stajyeri</h3>
+                <p class="company-meta"><a href="https://www.ziraatteknoloji.com/tr" class="company-link" target="_blank" rel="noopener noreferrer"><span data-lang="career.ziraat1.company">Ziraat Teknoloji</span> <span class="arrow arrow--up" aria-hidden="true">↗</span></a> <span aria-hidden="true">·</span> <span data-lang="career.ankara">Ankara</span></p>
+                <p data-lang="career.ziraat1.description" class="row-description">Yönetim ve analiz modülleri için Angular tabanlı arayüzleri Spring Boot REST servisleri ile entegre ettim. JWT kimlik doğrulama, Stripe ödeme altyapısı ve PDF fatura üretimi içeren satın alma akışını geliştirerek FinTech senaryolarında işlemsel güvenilirliği artırdım. Firebase altyapısı kullanarak 30 seviyeden oluşan Flutter tabanlı bir mobil uygulama geliştirdim ve 10 kullanıcı ile test süreçlerini yürüttüm.</p>
+                <ul class="career-impact" role="list">
+                  <li data-lang="career.ziraat1.impact1">Yönetim ve analiz modüllerinde Angular ve Spring Boot REST entegrasyonu</li>
+                  <li data-lang="career.ziraat1.impact2">JWT, Stripe ve PDF fatura içeren satın alma akışı</li>
+                  <li data-lang="career.ziraat1.impact3">30 seviyeli Flutter uygulaması ve 10 kullanıcıyla test</li>
+                </ul>
+                <ul class="chips" role="list">
+                  <li class="chip"><img src="assets/images/tech/angular.svg" width="14" height="14" alt=""> Angular</li>
+                  <li class="chip"><img src="assets/images/tech/spring.svg" width="14" height="14" alt=""> Spring Boot</li>
+                  <li class="chip">JWT</li>
+                  <li class="chip">Stripe</li>
+                  <li class="chip"><img src="assets/images/tech/flutter.svg" width="14" height="14" alt=""> Flutter</li>
+                  <li class="chip"><img src="assets/images/tech/firebase.svg" width="14" height="14" alt=""> Firebase</li>
+                </ul>
+              </div>
+            </article>
+            <article class="career-chapter" id="experience-ziraat2" data-sector="fintech" aria-labelledby="career-title-ziraat2">
+              <img class="career-watermark" src="assets/images/companies/ziraat-teknoloji.png" width="220" height="220" alt="" loading="lazy" decoding="async">
+              <div class="career-chapter-copy">
+                <div class="career-meta">
+                  <p class="mono row-meta" data-lang="career.ziraat2.date">Tem 2024 — Ağu 2024</p>
+                  <span class="career-type" data-lang="career.internship">Staj</span>
+                  <span class="career-sector" data-lang="career.sector.fintech">FinTech</span>
+                </div>
+                <h3 class="career-chapter-title" id="career-title-ziraat2" data-lang="career.ziraat2.position">Full Stack Geliştirici Stajyeri</h3>
+                <p class="company-meta"><a href="https://www.ziraatteknoloji.com/tr" class="company-link" target="_blank" rel="noopener noreferrer"><span data-lang="career.ziraat2.company">Ziraat Teknoloji</span> <span class="arrow arrow--up" aria-hidden="true">↗</span></a> <span aria-hidden="true">·</span> <span data-lang="career.ankara">Ankara</span></p>
+                <p data-lang="career.ziraat2.description" class="row-description">Angular ve Node.js/Express.js kullanarak rol bazlı yetkilendirme içeren dijital bankacılık arayüzleri geliştirdim. Simüle edilmiş bankacılık işlemlerinde PostgreSQL üzerinde veri tutarlılığı ve doğrulama süreçlerini sağladım.</p>
+                <ul class="career-impact" role="list">
+                  <li data-lang="career.ziraat2.impact1">Rol bazlı yetkilendirme içeren dijital bankacılık arayüzleri</li>
+                  <li data-lang="career.ziraat2.impact2">Simüle bankacılık işlemlerinde PostgreSQL ile veri tutarlılığı ve doğrulama</li>
+                </ul>
+                <ul class="chips" role="list">
+                  <li class="chip"><img src="assets/images/tech/angular.svg" width="14" height="14" alt=""> Angular</li>
+                  <li class="chip"><img src="assets/images/tech/nodejs.svg" width="14" height="14" alt=""> Node.js</li>
+                  <li class="chip">Express.js</li>
+                  <li class="chip"><img src="assets/images/tech/postgresql.svg" width="14" height="14" alt=""> PostgreSQL</li>
+                  <li class="chip">RESTful API</li>
+                </ul>
+              </div>
+            </article>
+            <article class="career-chapter" id="experience-stm" data-sector="defense" aria-labelledby="career-title-stm">
+              <img class="career-watermark" src="assets/images/companies/stm.webp" width="220" height="220" alt="" loading="lazy" decoding="async">
+              <div class="career-chapter-copy">
+                <div class="career-meta">
+                  <p class="mono row-meta" data-lang="career.stm.date">Oca 2024 — Şub 2024</p>
+                  <span class="career-type" data-lang="career.internship">Staj</span>
+                  <span class="career-sector" data-lang="career.sector.defense">Savunma</span>
+                </div>
+                <h3 class="career-chapter-title" id="career-title-stm" data-lang="career.stm.position">Gömülü Yazılım Stajyeri</h3>
+                <p class="company-meta"><a href="https://www.stm.com.tr/tr" class="company-link" target="_blank" rel="noopener noreferrer"><span data-lang="career.stm.company">STM</span> <span class="arrow arrow--up" aria-hidden="true">↗</span></a> <span aria-hidden="true">·</span> <span data-lang="career.ankara">Ankara</span></p>
+                <p data-lang="career.stm.description" class="row-description">TM4C1294XL mikrodenetleyici üzerinde, 1 adet donanım sensörü ile çalışan C/C++ tabanlı gömülü yazılımlar geliştirdim; zamanlayıcılar, kesmeler ve GPIO kullanarak gerçek zamanlı kısıtlar altında çalıştım. Düşük seviyeli mikrodenetleyici çevre birimlerini kullanarak birim seviyesinde doğrulama ve testler gerçekleştirdim.</p>
+                <ul class="career-impact" role="list">
+                  <li data-lang="career.stm.impact1">TM4C1294XL üzerinde sensörle çalışan C/C++ gömülü yazılımı</li>
+                  <li data-lang="career.stm.impact2">Zamanlayıcı, kesme ve GPIO ile gerçek zamanlı çalışma</li>
+                  <li data-lang="career.stm.impact3">Mikrodenetleyici çevre birimleriyle birim seviyesinde doğrulama</li>
+                </ul>
+                <ul class="chips" role="list">
+                  <li class="chip">C</li>
+                  <li class="chip">C++</li>
+                  <li class="chip">TM4C1294XL</li>
+                  <li class="chip">GPIO</li>
+                  <li data-lang="career.embedded" class="chip">Gömülü Sistemler</li>
+                </ul>
+              </div>
+            </article>
+            <article class="career-chapter" id="experience-mobiliz" data-sector="mobile" aria-labelledby="career-title-mobiliz">
+              <img class="career-watermark" src="assets/images/companies/mobiliz.png" width="220" height="220" alt="" loading="lazy" decoding="async">
+              <div class="career-chapter-copy">
+                <div class="career-meta">
+                  <p class="mono row-meta" data-lang="career.mobiliz.date">Haz 2023 — Tem 2023</p>
+                  <span class="career-type" data-lang="career.internship">Staj</span>
+                  <span class="career-sector" data-lang="career.sector.mobile">Mobil</span>
+                </div>
+                <h3 class="career-chapter-title" id="career-title-mobiliz" data-lang="career.mobiliz.position">iOS Geliştirici Stajyeri</h3>
+                <p class="company-meta"><a href="https://mobiliz.com.tr/" class="company-link" target="_blank" rel="noopener noreferrer"><span data-lang="career.mobiliz.company">Mobiliz</span> <span class="arrow arrow--up" aria-hidden="true">↗</span></a> <span aria-hidden="true">·</span> <span data-lang="career.ankara">Ankara</span></p>
+                <p data-lang="career.mobiliz.description" class="row-description">Swift, Firebase Authentication, Firestore ve Google Maps API kullanarak 3 adet dahili iOS uygulaması için konum bazlı özellikler geliştirdim.</p>
+                <ul class="career-impact" role="list">
+                  <li data-lang="career.mobiliz.impact1">3 dahili iOS uygulamasında konum bazlı özellikler</li>
+                  <li data-lang="career.mobiliz.impact2">Swift ile Firebase Authentication, Firestore ve Google Maps API kullanımı</li>
+                </ul>
+                <ul class="chips" role="list">
+                  <li class="chip">Swift</li>
+                  <li class="chip"><img src="assets/images/tech/firebase.svg" width="14" height="14" alt=""> Firebase</li>
+                  <li class="chip">Firestore</li>
+                  <li class="chip">Google Maps API</li>
+                  <li class="chip">iOS</li>
+                </ul>
+              </div>
+            </article>
+            <article class="career-chapter" id="experience-crypttech" data-sector="ai" aria-labelledby="career-title-crypttech">
+              <img class="career-watermark" src="assets/images/companies/crypttech.svg" width="220" height="220" alt="" loading="lazy" decoding="async">
+              <div class="career-chapter-copy">
+                <div class="career-meta">
+                  <p class="mono row-meta" data-lang="career.crypttech.date">Oca 2023 — Şub 2023</p>
+                  <span class="career-type" data-lang="career.internship">Staj</span>
+                  <span class="career-sector" data-lang="career.sector.ai">Yapay Zeka</span>
+                </div>
+                <h3 class="career-chapter-title" id="career-title-crypttech" data-lang="career.crypttech.position">Makine Öğrenmesi &amp; Yapay Zeka Stajyeri</h3>
+                <p class="company-meta"><a href="https://www.crypttech.com/about.html" class="company-link" target="_blank" rel="noopener noreferrer"><span data-lang="career.crypttech.company">Crypttech</span> <span class="arrow arrow--up" aria-hidden="true">↗</span></a> <span aria-hidden="true">·</span> <span data-lang="career.istanbul">İstanbul</span></p>
+                <p data-lang="career.crypttech.description" class="row-description">Python ve Scikit-learn kullanarak tahminleme ve karşılaştırma amaçlı makine öğrenmesi modelleri ve veri işleme akışları tasarladım.</p>
+                <ul class="career-impact" role="list">
+                  <li data-lang="career.crypttech.impact1">Tahminleme ve karşılaştırma için makine öğrenmesi modelleri</li>
+                  <li data-lang="career.crypttech.impact2">Python ve Scikit-learn ile veri işleme akışları</li>
+                </ul>
+                <ul class="chips" role="list">
+                  <li class="chip"><img src="assets/images/tech/python.svg" width="14" height="14" alt=""> Python</li>
+                  <li class="chip">Scikit-learn</li>
+                  <li data-lang="career.ml" class="chip">Makine Öğrenmesi</li>
+                </ul>
+              </div>
+            </article>
+            <article class="career-chapter" id="experience-karel" data-sector="embedded" aria-labelledby="career-title-karel">
+              <img class="career-watermark" src="assets/images/companies/karel.svg" width="220" height="220" alt="" loading="lazy" decoding="async">
+              <div class="career-chapter-copy">
+                <div class="career-meta">
+                  <p class="mono row-meta" data-lang="career.karel.date">Haz 2022 — Ağu 2022</p>
+                  <span class="career-type" data-lang="career.internship">Staj</span>
+                  <span class="career-sector" data-lang="career.sector.embedded">IoT / Gömülü</span>
+                </div>
+                <h3 class="career-chapter-title" id="career-title-karel" data-lang="career.karel.position">Gömülü Yazılım Stajyeri</h3>
+                <p class="company-meta"><a href="https://www.karel.com.tr/" class="company-link" target="_blank" rel="noopener noreferrer"><span data-lang="career.karel.company">Karel</span> <span class="arrow arrow--up" aria-hidden="true">↗</span></a> <span aria-hidden="true">·</span> <span data-lang="career.ankara">Ankara</span></p>
+                <p data-lang="career.karel.description" class="row-description">STM32 tabanlı sistemlerde 2 adet çevresel sensör entegre ederek veri toplama ve seri haberleşme özelliklerine sahip gömülü yazılımlar geliştirdim.</p>
+                <ul class="career-impact" role="list">
+                  <li data-lang="career.karel.impact1">STM32 tabanlı sistemlere 2 çevresel sensör entegrasyonu</li>
+                  <li data-lang="career.karel.impact2">Veri toplama ve seri haberleşme için gömülü yazılım</li>
+                </ul>
+                <ul class="chips" role="list">
+                  <li class="chip">STM32</li>
+                  <li class="chip">C</li>
+                  <li data-lang="career.serial" class="chip">Seri Haberleşme</li>
+                  <li data-lang="career.sensor" class="chip">Sensör Entegrasyonu</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+        <p class="career-footer">
+          <a href="assets/docs/CV_Musa_Kaan_Altin_TR.pdf" download="CV_Musa_Kaan_Altin_TR.pdf" data-cv class="button button--secondary">
+            <span data-lang="career.downloadCV">Tam CV'yi indir</span><span aria-hidden="true">⤓</span>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section projects" id="projeler" aria-labelledby="projeler-title" tabindex="-1">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-title" id="projeler-title" data-lang="projects.heading">Gerçek problemleri çözen projeler</h2>
+        </div>
+        <p data-lang="projects.subtitle" class="section-intro">Son zamanlarda üzerinde çalıştığım öne çıkan projeler</p>
+        <div class="project-carousel">
+          <ul class="project-list" id="project-slides">
+            <li class="project-row">
+              <div class="project-thumbnail" aria-hidden="true">
+                <div class="project-placeholder"><i class="fas fa-cart-shopping" aria-hidden="true"></i><span>marketplace</span></div>
+                <img src="assets/images/projects/n11lite-card.webp" width="1008" height="908" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="project-content">
+                <p class="project-meta"><span data-lang="projects.featured">Öne Çıkan</span> <time datetime="2025">2025</time></p>
+                <h3 data-lang="projects.n11.title" class="row-title">N11Lite Marketplace</h3>
+                <p data-lang="projects.n11.description" class="row-description">Spring Boot 3 ve React ile geliştirilmiş uçtan uca pazar yeri: JWT + e-posta doğrulamalı giriş, sepet, kupon, iyzico sandbox ödeme ve admin sipariş yönetimi.</p>
+                <ul class="chips">
+                  <li class="chip">Java 21</li>
+                  <li class="chip">Spring Boot 3</li>
+                  <li class="chip">Spring Security</li>
+                  <li class="chip">PostgreSQL</li>
+                  <li class="chip">React</li>
+                  <li class="chip">Docker</li>
+                </ul>
+                <ul class="project-features">
+                  <li data-lang="projects.n11.feature1">iyzico ile ödeme akışı</li>
+                  <li data-lang="projects.n11.feature2">Flyway, Swagger, GitHub Actions CI</li>
+                  <li data-lang="projects.n11.feature3">Katmanlı mimari, DTO ve mapper yapısı</li>
+                </ul>
+                <div class="project-actions"><a href="https://github.com/MKaaNa/n11lite-marketplace" class="text-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span data-lang="projects.code">Kodu GitHub’da gör</span><span class="arrow arrow--up" aria-hidden="true">↗</span></a></div>
+              </div>
+            </li>
+            <li class="project-row">
+              <div class="project-thumbnail" aria-hidden="true">
+                <div class="project-placeholder"><i class="fas fa-hotel" aria-hidden="true"></i><span>hotel-reservation</span></div>
+                <img src="assets/images/projects/art-hotel.svg?v=1" width="800" height="720" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="project-content">
+                <p class="project-meta"><span data-lang="projects.webApp">Web Uygulaması</span> <time datetime="2025">2025</time></p>
+                <h3 data-lang="projects.hotel.title" class="row-title">Hotel Reservation System</h3>
+                <p data-lang="projects.hotel.description" class="row-description">Spring Boot ve Angular ile geliştirilmiş, 4 adet REST API, JWT kimlik doğrulama ve rol bazlı yetkilendirme içeren full-stack otel rezervasyon uygulaması.</p>
+                <ul class="chips">
+                  <li class="chip">Spring Boot</li>
+                  <li class="chip">Angular</li>
+                  <li class="chip">JWT</li>
+                </ul>
+                <ul class="project-features">
+                  <li data-lang="projects.hotel.feature1">Gerçek zamanlı rezervasyon</li>
+                  <li data-lang="projects.hotel.feature3">Rol bazlı yetkilendirme</li>
+                </ul>
+                <div class="project-actions"><a href="https://github.com/MKaaNa/OtelRezervasyon" class="text-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span data-lang="projects.code">Kodu GitHub’da gör</span><span class="arrow arrow--up" aria-hidden="true">↗</span></a></div>
+              </div>
+            </li>
+            <li class="project-row">
+              <div class="project-thumbnail" aria-hidden="true">
+                <div class="project-placeholder"><i class="fas fa-building-columns" aria-hidden="true"></i><span>banking-web-app</span></div>
+                <img src="assets/images/projects/art-banking.svg?v=2" width="800" height="720" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="project-content">
+                <p class="project-meta"><span data-lang="projects.webApp">Web Uygulaması</span> <time datetime="2024">2024</time></p>
+                <h3 data-lang="projects.banking.title" class="row-title">Banking Web App</h3>
+                <p data-lang="projects.banking.description" class="row-description">React ve Express.js ile geliştirilmiş, JWT kimlik doğrulama ve PostgreSQL üzerinde işlemsel veri kaydı içeren bankacılık uygulaması.</p>
+                <ul class="chips">
+                  <li class="chip">React</li>
+                  <li class="chip">Express.js</li>
+                  <li class="chip">PostgreSQL</li>
+                  <li class="chip">JWT</li>
+                </ul>
+                <ul class="project-features">
+                  <li data-lang="projects.banking.feature1">JWT kimlik doğrulama</li>
+                  <li data-lang="projects.banking.feature2">İşlemsel veri tutarlılığı</li>
+                </ul>
+                <div class="project-actions"><a href="https://github.com/MKaaNa/fullstack-bank-app" class="text-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span data-lang="projects.code">Kodu GitHub’da gör</span><span class="arrow arrow--up" aria-hidden="true">↗</span></a></div>
+              </div>
+            </li>
+            <li class="project-row">
+              <div class="project-thumbnail" aria-hidden="true">
+                <div class="project-placeholder"><i class="fas fa-route" aria-hidden="true"></i><span>spring-cloud-gateway</span></div>
+                <img src="assets/images/projects/art-gateway.svg?v=1" width="800" height="720" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="project-content">
+                <p class="project-meta"><span data-lang="projects.backend">Backend</span> <time datetime="2025">2025</time></p>
+                <h3 data-lang="projects.gateway.title" class="row-title">API Gateway</h3>
+                <p data-lang="projects.gateway.description" class="row-description">Spring Cloud Gateway ile geliştirilmiş, merkezi kimlik doğrulama, yönlendirme ve tenant bazlı erişim kontrolü sağlayan API Gateway. Mikroservis mimarisinde tüm servislere tek giriş noktası.</p>
+                <ul class="chips">
+                  <li class="chip">Spring Cloud Gateway</li>
+                  <li class="chip">Spring Boot</li>
+                  <li class="chip">JWT</li>
+                  <li class="chip">Microservices</li>
+                  <li class="chip">Redis</li>
+                </ul>
+                <ul class="project-features">
+                  <li data-lang="projects.gateway.feature1">Merkezi kimlik doğrulama</li>
+                  <li data-lang="projects.gateway.feature2">JWT doğrulaması</li>
+                  <li data-lang="projects.gateway.feature3">Tenant bazlı yönlendirme</li>
+                  <li data-lang="projects.gateway.feature4">Servis yönlendirme katmanı</li>
+                </ul>
+              </div>
+            </li>
+            <li class="project-row">
+              <div class="project-thumbnail" aria-hidden="true">
+                <div class="project-placeholder"><i class="fas fa-puzzle-piece" aria-hidden="true"></i><span>puzzle-master</span></div>
+                <img src="assets/images/projects/art-puzzle.svg?v=1" width="800" height="720" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="project-content">
+                <p class="project-meta"><span data-lang="projects.mobile">Mobil</span></p>
+                <h3 data-lang="projects.puzzle.title" class="row-title">Puzzle Master</h3>
+                <p data-lang="projects.puzzle.description" class="row-description">Firebase destekli, power-up özellikli eğlenceli mobil puzzle oyunu. Kullanıcı skorları ve sosyal özellikler.</p>
+                <ul class="chips">
+                  <li class="chip">Flutter</li>
+                  <li class="chip">Firebase</li>
+                  <li class="chip">Dart</li>
+                </ul>
+                <ul class="project-features">
+                  <li data-lang="projects.puzzle.feature1">Cross-platform</li>
+                  <li data-lang="projects.puzzle.feature2">Gerçek zamanlı skor</li>
+                </ul>
+                <div class="project-actions"><a href="https://puzzlemonster-95a8d.web.app/" class="text-link" target="_blank" rel="noopener noreferrer"><span data-lang="projects.liveDemo">Canlı Demo</span><span class="arrow arrow--up" aria-hidden="true">↗</span></a></div>
+              </div>
+            </li>
+            <li class="project-row">
+              <div class="project-thumbnail" aria-hidden="true">
+                <div class="project-placeholder"><i class="fas fa-chart-line" aria-hidden="true"></i><span>disease-risk-model</span></div>
+                <img src="assets/images/projects/art-risk.svg?v=1" width="800" height="720" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="project-content">
+                <p class="project-meta"><span data-lang="projects.dataScience">Veri Bilimi</span></p>
+                <h3 data-lang="projects.aiDisease.title" class="row-title">Yapay Zeka Tabanlı Hastalık Risk Tahmini</h3>
+                <p data-lang="projects.aiDisease.description" class="row-description">Yaklaşık 200.000 örnekten oluşan veri seti üzerinde Python ve Scikit-learn kullanılarak risk tahmini yapan modeller geliştirildi ve Streamlit ile görselleştirildi.</p>
+                <ul class="chips">
+                  <li class="chip">Python</li>
+                  <li class="chip">Scikit-learn</li>
+                  <li class="chip">Streamlit</li>
+                </ul>
+                <ul class="project-features">
+                  <li data-lang="projects.aiDisease.feature1">~200K örnek veri seti</li>
+                  <li data-lang="projects.aiDisease.feature2">Risk tahmini modelleri</li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+          <div class="carousel-controls" hidden>
+            <button class="icon-button carousel-arrow" type="button" data-carousel-step="-1" aria-controls="project-slides" aria-label="Önceki proje" data-lang-label="projects.previous"><span aria-hidden="true">←</span></button>
+            <div class="carousel-numerals" role="group" aria-label="Proje seç" data-lang-label="projects.choose"></div>
+            <button class="icon-button carousel-arrow" type="button" data-carousel-step="1" aria-controls="project-slides" aria-label="Sonraki proje" data-lang-label="projects.next"><span aria-hidden="true">→</span></button>
+          </div>
+          <p class="carousel-hint" id="project-drag-hint" data-lang="projects.drag" hidden>Çevirmek için sürükleyin</p>
+          <p class="sr-only carousel-status" aria-live="polite" aria-atomic="true"></p>
+        </div>
+        <a href="https://github.com/MKaaNa?tab=repositories" class="text-link section-link" target="_blank" rel="noopener noreferrer"><span data-lang="projects.moreProjects">Tüm projeler GitHub'da</span><span class="arrow arrow--up" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section skills" id="yetenekler" aria-labelledby="yetenekler-title" tabindex="-1">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label" data-lang="skills.title">Yetenekler</p>
+          <h2 class="section-title" id="yetenekler-title" data-lang="skills.heading">Her gün kullandığım teknolojiler</h2>
+        </div>
+        <p data-lang="skills.subtitle" class="section-intro">Projelerimde aktif olarak kullandığım teknolojiler</p>
+        <div class="architecture" role="group" aria-label="Sistem mimarisi" data-lang-label="skills.architecture">
+          <div class="architecture-map">
+            <svg class="architecture-wires" aria-hidden="true" focusable="false"></svg>
+            <div class="architecture-lane architecture-lane--client" data-lane="client">
+              <h3 data-lang="skills.lanes.client">İstemci</h3>
+              <p class="sr-only" data-lang="skills.descriptions.other">Web, mobil ve makine öğrenmesi</p>
+              <ul class="architecture-nodes">
+                <li class="architecture-node" data-tech="angular" tabindex="0" style="--brand: #e8308c"><img src="assets/images/tech/angular.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Angular</span></li>
+                <li class="architecture-node" data-tech="react" tabindex="0" style="--brand: #61dafb"><img src="assets/images/tech/react.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>React</span></li>
+                <li class="architecture-node" data-tech="vue" tabindex="0" style="--brand: #42b883"><img src="assets/images/tech/vuejs.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Vue.js</span></li>
+                <li class="architecture-node" data-tech="flutter" tabindex="0" style="--brand: #29b6f6"><img src="assets/images/tech/flutter.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Flutter</span></li>
+              </ul>
+            </div>
+            <div class="architecture-lane architecture-lane--edge" data-lane="edge">
+              <h3 data-lang="skills.lanes.edge">Ağ geçidi</h3>
+              <p class="sr-only" data-lang="skills.descriptions.backend">Güvenli ve ölçeklenebilir servisler</p>
+              <div class="architecture-gateway">
+                <div class="architecture-node architecture-node--gateway" data-tech="gateway" tabindex="0" style="--brand: #6db33f">
+                  <img src="assets/images/tech/spring.svg" width="32" height="32" alt="" loading="lazy" decoding="async"><span>Spring Cloud Gateway</span>
+                </div>
+                <div class="architecture-node architecture-node--security" data-tech="gateway" tabindex="0" style="--brand: #6db33f">
+                  <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10Z"/><path d="m9 12 2 2 4-4"/></svg><span>Spring Security · JWT</span>
+                </div>
+              </div>
+            </div>
+            <div class="architecture-lane architecture-lane--services" data-lane="services">
+              <h3 data-lang="skills.lanes.services">Servisler</h3>
+              <span class="sr-only" data-lang="skills.daily">Günlük kullanım</span>
+              <ul class="architecture-nodes">
+                <li class="architecture-node architecture-node--java" data-tech="boot" tabindex="0" style="--brand: #ed8b00"><img src="assets/images/tech/java.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span><span class="sr-only">Java &amp; </span>Spring Boot</span></li>
+                <li class="architecture-node architecture-node--java" data-tech="microservices" tabindex="0" style="--brand: #ed8b00"><img src="assets/images/tech/java.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Microservices</span></li>
+                <li class="architecture-node architecture-node--java" data-tech="rest" tabindex="0" style="--brand: #ed8b00"><img src="assets/images/tech/java.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>REST API<span class="sr-only"> Design</span></span></li>
+                <li class="architecture-node architecture-node--compact" data-tech="nodejs" tabindex="0" style="--brand: #5fa04e"><img src="assets/images/tech/nodejs.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Node.js</span></li>
+              </ul>
+            </div>
+            <div class="architecture-lane architecture-lane--data" data-lane="data">
+              <h3 data-lang="skills.lanes.data">Veri ve altyapı</h3>
+              <p class="sr-only" data-lang="skills.descriptions.infra">Veri, mesajlaşma ve geliştirme araçları</p>
+              <ul class="architecture-nodes">
+                <li class="architecture-node" data-tech="postgres" tabindex="0" style="--brand: #4483af"><img src="assets/images/tech/postgresql.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>PostgreSQL</span></li>
+                <li class="architecture-node" data-tech="redis" tabindex="0" style="--brand: #dc382d"><img src="assets/images/tech/redis.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Redis</span></li>
+                <li class="architecture-node" data-tech="rabbit" tabindex="0" style="--brand: #f60"><img src="assets/images/tech/rabbitmq.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>RabbitMQ <small data-lang="skills.queue">Kuyruk</small></span></li>
+              </ul>
+              <div class="architecture-platform">
+                <h4 data-lang="skills.platform">Platform</h4>
+                <ul class="architecture-nodes architecture-nodes--platform">
+                  <li class="architecture-node" data-tech="docker" tabindex="0" style="--brand: #2496ed"><img src="assets/images/tech/docker.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Docker</span></li>
+                  <li class="architecture-node" data-tech="git" tabindex="0" style="--brand: #f05032"><img src="assets/images/tech/git.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Git</span></li>
+                  <li class="architecture-node" data-tech="github" tabindex="0" style="--brand: var(--secondary)"><img src="assets/images/tech/github.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>GitHub</span></li>
+                  <li class="architecture-node" data-tech="firebase" tabindex="0" style="--brand: #ff9100"><img src="assets/images/tech/firebase.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Firebase</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="architecture-other">
+            <h3 data-lang="skills.lanes.other">Diğer</h3>
+              <ul class="architecture-nodes">
+                <li class="architecture-node architecture-node--compact" data-tech="python" tabindex="0" style="--brand: #3776ab"><img src="assets/images/tech/python.svg" width="24" height="24" alt="" loading="lazy" decoding="async"><span>Python / ML</span></li>
+              </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blog" id="yazilar" aria-labelledby="yazilar-title" tabindex="-1">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label" data-lang="blog.title">Yazılar</p>
+          <h2 class="section-title" id="yazilar-title" data-lang="blog.heading">Öğrendiklerimi paylaşıyorum</h2>
+        </div>
+        <p data-lang="blog.subtitle" class="section-intro">Teknik konularda yazdığım makaleler ve deneyimlerim</p>
+        <div class="writing-summary">
+          <span class="writing-medium"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="6.1" cy="12" rx="5.4" ry="5.7"/><ellipse cx="16" cy="12" rx="2.8" ry="5.4"/><ellipse cx="22" cy="12" rx="1.2" ry="4.8"/></svg><span data-lang="blog.summary.medium">Medium’da</span></span>
+        </div>
+        <ul class="article-list">
+          <li class="article-featured">
+            <a href="https://medium.com/@mkaanaltin/folder-structure-in-frontend-projects-react-3559659b855a" class="article-card" target="_blank" rel="noopener noreferrer">
+              <div class="article-cover article-cover--react">
+                <div class="cover-tree" aria-hidden="true">
+                  <p><span class="folder-icon"></span>src/</p>
+                  <ul>
+                    <li><span class="folder-icon"></span>components/</li>
+                    <li><span class="folder-icon"></span>pages/</li>
+                    <li><span class="folder-icon"></span>hooks/</li>
+                    <li><span class="folder-icon"></span>services/</li>
+                    <li><span class="folder-icon"></span>utils/</li>
+                  </ul>
+                </div>
+                <img class="cover-react-logo" src="assets/images/tech/react.svg" width="30" height="30" alt="" loading="lazy" decoding="async">
+              </div>
+              <div class="article-body">
+                <p class="article-meta row-meta"><span>Medium</span> <time datetime="2024-07-24">2024</time></p>
+                <h3 class="row-title">Folder Structure in Frontend Projects (React)</h3>
+                <p data-lang="blog.articles.article1.excerpt" class="row-description">React projelerinde doğru klasör yapısının önemi ve best practice'ler hakkında detaylı açıklamalar.</p>
+                <ul class="chips">
+                  <li class="chip">React</li>
+                  <li class="chip">Frontend</li>
+                  <li class="chip">Architecture</li>
+                </ul>
+                <span class="article-cta"><span data-lang="blog.readArticle">Makaleyi oku</span><span class="arrow arrow--up" aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/towardsdev/introduction-02fcf9c3bb1f" class="article-card" target="_blank" rel="noopener noreferrer">
+              <div class="article-cover article-cover--git">
+                <div class="cover-git-graph" aria-hidden="true">
+                  <div class="git-tracks"><span class="git-main-track"></span><span class="git-feature-track"></span></div>
+                  <span class="git-commit git-commit--init">init</span>
+                  <span class="git-commit git-commit--feature">feat: auth</span>
+                  <span class="git-commit git-commit--merge">merge</span>
+                </div>
+              </div>
+              <div class="article-body">
+                <p class="article-meta row-meta"><span>Towards Dev</span> <time datetime="2024-07-24">2024</time></p>
+                <h3 class="row-title">Introduction to Git &amp; GitHub</h3>
+                <p data-lang="blog.articles.article2.excerpt" class="row-description">Git ve GitHub'ın yazılım dünyasındaki önemi, version control sistemleri ve ekip çalışmasında nasıl kullanıldığına dair kapsamlı bir rehber.</p>
+                <ul class="chips">
+                  <li class="chip">Git</li>
+                  <li class="chip">GitHub</li>
+                  <li class="chip">Version Control</li>
+                </ul>
+                <span class="article-cta"><span data-lang="blog.readArticle">Makaleyi oku</span><span class="arrow arrow--up" aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="https://medium.com/@mkaanaltin/mpa-spa-1a37d3cc93f4" class="article-card" target="_blank" rel="noopener noreferrer">
+              <div class="article-cover article-cover--web">
+                <div class="cover-web-diagram" aria-hidden="true">
+                  <div class="web-model">
+                    <span>MPA</span>
+                    <div class="web-pages">
+                      <i class="web-page"></i><b>↻</b><i class="web-page"></i><b>↻</b><i class="web-page"></i>
+                    </div>
+                  </div>
+                  <div class="web-model">
+                    <span>SPA</span>
+                    <div class="web-page web-page--spa">
+                      <div class="web-panels">
+                        <i class="web-panel"></i><i class="web-panel web-panel--next"></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="article-body">
+                <p class="article-meta row-meta"><span>Medium</span> <time datetime="2024-07-26">2024</time></p>
+                <h3 class="row-title">MPA vs SPA</h3>
+                <p data-lang="blog.articles.article3.excerpt" class="row-description">Multi-Page Application ve Single-Page Application arasındaki farklar, avantajlar ve hangi durumda hangisinin tercih edilmesi gerektiği.</p>
+                <ul class="chips">
+                  <li class="chip"><span data-lang="blog.webDevelopment">Web Geliştirme</span></li>
+                  <li class="chip">SPA</li>
+                  <li class="chip">MPA</li>
+                  <li class="chip">Architecture</li>
+                </ul>
+                <span class="article-cta"><span data-lang="blog.readArticle">Makaleyi oku</span><span class="arrow arrow--up" aria-hidden="true">↗</span></span>
+              </div>
+            </a>
+          </li>
+        </ul>
+        <a href="https://medium.com/@mkaanaltin" class="button button--secondary section-link" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="6.1" cy="12" rx="5.4" ry="5.7"/><ellipse cx="16" cy="12" rx="2.8" ry="5.4"/><ellipse cx="22" cy="12" rx="1.2" ry="4.8"/></svg><span data-lang="blog.allArticles">Tüm yazıları Medium’da gör</span><span class="arrow arrow--up" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section contact" id="iletisim" aria-labelledby="iletisim-title" tabindex="-1">
+      <div class="container contact-layout">
+        <div class="contact-heading">
+          <div class="section-heading">
+            <p class="section-label" data-lang="contact.title">İletişim</p>
+            <h2 class="section-title" id="iletisim-title" data-lang="contact.heading">Birlikte çalışalım</h2>
+          </div>
+          <p data-lang="contact.description" class="contact-description">Yeni projeler, iş birlikleri veya teknoloji hakkında sohbet etmek istiyorsanız, benimle iletişime geçmekten çekinmeyin.</p>
+        </div>
+        <div class="contact-details">
+          <p class="contact-person"><strong>Musa Kaan Altın</strong><span>Java Backend Developer</span></p>
+          <div class="email-actions">
+            <a class="contact-email" href="mailto:mkaanaltin@gmail.com">mkaanaltin@gmail.com</a>
+            <button class="button button--secondary icon-button contact-outline-icon" type="button" id="copy-email"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span class="copy-caption" data-lang="contact.copy">E-posta adresini kopyala</span></button>
+            <p class="sr-only" id="copy-status" role="status"></p>
+          </div>
+          <ul class="contact-channels">
+            <li><a href="https://github.com/MKaaNa" target="_blank" rel="noopener noreferrer"><img src="assets/images/tech/github.svg" width="20" height="20" alt="" loading="lazy" decoding="async"><span>GitHub</span><span class="channel-handle">MKaaNa</span><span class="arrow arrow--up" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://linkedin.com/in/mkaana/" target="_blank" rel="noopener noreferrer"><span class="channel-linkedin" aria-hidden="true">in</span><span>LinkedIn</span><span class="channel-handle">mkaana</span><span class="arrow arrow--up" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://medium.com/@mkaanaltin" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><ellipse cx="6.1" cy="12" rx="5.4" ry="5.7"/><ellipse cx="16" cy="12" rx="2.8" ry="5.4"/><ellipse cx="22" cy="12" rx="1.2" ry="4.8"/></svg><span>Medium</span><span class="channel-handle">@mkaanaltin</span><span class="arrow arrow--up" aria-hidden="true">↗</span></a></li>
+            <li><a href="mailto:mkaanaltin@gmail.com"><svg class="contact-outline-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span data-lang="contact.methods.email">E-posta</span><span class="channel-handle">mkaanaltin@gmail.com</span><span class="arrow arrow--up" aria-hidden="true">↗</span></a></li>
+          </ul>
+          <div class="contact-meta">
+            <p class="contact-outline-icon"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 10c0 5-7 10-7 10s-7-5-7-10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg><span data-lang="contact.locationWithTimezone">Ankara, Türkiye (GMT+3)</span></p>
+            <p class="contact-outline-icon response-note"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg><span data-lang="contact.responseNote">Genellikle 24 saat içinde yanıt veririm.</span></p>
+          </div>
+        </div>
+        <div class="form-card">
+          <div class="topic-chips" role="group" aria-label="Konu"><button type="button" aria-pressed="false" data-lang="contact.topic.project">Yeni proje</button><button type="button" aria-pressed="false" data-lang="contact.topic.collab">İş birliği</button><button type="button" aria-pressed="false" data-lang="contact.topic.chat">Teknoloji sohbeti</button></div>
+          <form action="https://formspree.io/f/mrblkwry" method="POST" id="contact-form" aria-label="İletişim formu" data-lang-label="contact.formLabel">
+          <div class="composer-bar">
+            <span class="composer-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span data-lang="contact.form.composer">Yeni mesaj</span>
+          </div>
+          <div class="form-group composer-recipient">
+            <label for="recipient" data-lang="contact.form.recipient">Kime</label>
+            <input id="recipient" type="text" value="mkaanaltin@gmail.com" readonly>
+          </div>
+          <div class="form-group">
+            <label for="name" data-lang="contact.form.name">İsim</label>
+            <input type="text" id="name" name="name" autocomplete="name" data-lang-placeholder="contact.form.namePlaceholder" placeholder="Adınız" required aria-required="true" aria-describedby="name-help">
+            <div id="name-help" class="sr-only" data-lang="contact.nameHelp">Tam adınızı giriniz</div>
+          </div>
+          <div class="form-group">
+            <label for="email" data-lang="contact.form.email">E-posta</label>
+            <input type="email" id="email" name="email" autocomplete="email" data-lang-placeholder="contact.form.emailPlaceholder" placeholder="email@example.com" required aria-required="true" aria-describedby="email-help">
+            <div id="email-help" class="sr-only" data-lang="contact.emailHelp">Geçerli bir e-posta adresi giriniz</div>
+          </div>
+          <div class="form-group">
+            <label for="subject" data-lang="contact.form.subject">Konu</label>
+            <input type="text" id="subject" name="subject" data-lang-placeholder="contact.form.subjectPlaceholder" placeholder="Mesajınızın konusu" aria-describedby="subject-help">
+            <div id="subject-help" class="sr-only" data-lang="contact.subjectHelp">Mesajınızın konusunu kısaca belirtiniz</div>
+          </div>
+          <div class="form-group composer-message">
+            <label for="message" data-lang="contact.form.message">Mesaj</label>
+            <textarea id="message" name="message" data-lang-placeholder="contact.form.messagePlaceholder" placeholder="Mesajınızı buraya yazın..." rows="5" required aria-required="true" aria-describedby="message-help"></textarea>
+            <div id="message-help" class="sr-only" data-lang="contact.messageHelp">Detaylı mesajınızı buraya yazabilirsiniz</div>
+          </div>
+          <div class="composer-footer contact-outline-icon">
+            <button type="submit" class="button button--primary" id="submit-btn" aria-describedby="form-status">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4 20-7ZM11 13 22 2"/></svg>
+              <span class="btn-text" data-lang="contact.form.submit">Mesaj Gönder</span>
+            </button>
+            <div id="form-status" role="alert" aria-live="polite"></div>
+          </div>
+        </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p>© 2026 Musa Kaan Altın</p>
+        <ul class="footer-stack"><li>HTML</li><li>CSS</li><li>JS</li><li>GitHub Pages</li></ul>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/MKaaNa" class="icon-button" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+        <a href="https://linkedin.com/in/mkaana/" class="icon-button" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="https://medium.com/@mkaanaltin" class="icon-button" target="_blank" rel="noopener noreferrer" aria-label="Medium"><i class="fab fa-medium" aria-hidden="true"></i></a>
+        <a class="icon-button" href="mailto:mkaanaltin@gmail.com" aria-label="E-posta" data-lang-label="contact.methods.email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="portfolio.js?v=20261207-v43" defer></script>
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="pages.js?v=20261207-v43" defer></script>
+  <script src="showcase.js?v=20261207-v43" defer></script>
+</body>
+</html>

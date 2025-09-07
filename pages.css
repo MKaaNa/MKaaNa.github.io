@@ -1,0 +1,22 @@
+/* ---------- One section = one screen ---------- */
+html.paged { scroll-behavior: auto; }
+html.paged main > section { display: flex; flex-direction: column; justify-content: center; min-height: 0; height: 100svh; margin: 0; padding-block: var(--nav-height, 64px) 0; overflow: hidden; }
+html.paged main > section:not(.hero) > .container { flex: none; margin: 0 auto; }
+html.paged .hero { display: grid; justify-content: stretch; grid-template-rows: 1fr auto; }
+html.paged .contact { height: calc(100svh - 84px); }
+html.paged .footer { height: 84px; overflow: hidden; }
+html.paged .section-heading .section-title { font-size: clamp(2rem, 3.4vw, 3rem); }
+
+/* Short screens: wide project card and three equal article cards instead of shrinking everything */
+html.paged .project-list { --project-width: min(780px, 62vw); }
+html.paged .project-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+html.paged .project-thumbnail { aspect-ratio: auto; height: 100%; min-height: 340px; }
+html.paged .project-content { padding: 20px 22px; }
+html.paged .carousel-hint { display: none; }
+html.paged .article-list { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto; gap: 18px; }
+html.paged .article-featured { grid-column: auto; grid-row: auto; }
+html.paged .article-featured .article-cover, html.paged .article-cover { flex: none; height: clamp(150px, 27vh, 260px); min-height: 0; }
+html.paged .article-featured .row-title { font-size: 1.25rem; }
+html.paged .article-body { padding: 16px 18px; }
+html.paged .cover-tree { width: 100%; padding: 8px 14px; font-size: .8125rem; line-height: 1.7; }
+html.paged .writing .section-label { display: none; }
