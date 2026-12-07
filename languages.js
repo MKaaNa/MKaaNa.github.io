@@ -1,3 +1,17 @@
+const EXPERIENCE = (() => {
+  const worked = new Set();
+  const add = (from, to) => {
+    const d = new Date(from[0], from[1] - 1);
+    const end = new Date(to[0], to[1] - 1);
+    for (; d <= end; d.setMonth(d.getMonth() + 1)) worked.add(d.getFullYear() * 12 + d.getMonth());
+  };
+  const now = new Date();
+  [[[2022, 6], [2022, 8]], [[2023, 1], [2023, 2]], [[2023, 6], [2023, 7]], [[2024, 1], [2024, 2]],
+   [[2024, 7], [2024, 8]], [[2025, 1], [2025, 6]], [[2025, 6], [2025, 7]],
+   [[2025, 10], [now.getFullYear(), now.getMonth() + 1]]].forEach(([from, to]) => add(from, to));
+  return `${Math.floor(worked.size / 5) * 5}+`;
+})();
+
 const languages = {
   tr: {
     seoTitle: "Musa Kaan Altın | Java Backend Geliştirici | Spring Boot | Microservices",
@@ -18,7 +32,7 @@ const languages = {
       skip: "Ana içeriğe geç",
       name: "Musa Kaan Altın",
       downloadCV: "CV İndir",
-      experience: "20+ ay deneyim",
+      experience: `${EXPERIENCE} ay deneyim`,
       companies: "7 şirket",
       companyStrip: "Deneyim kazandığım şirketler",
       scroll: "Aşağı kaydır",
@@ -56,13 +70,14 @@ const languages = {
     },
     proof: {
       experience: "Ay deneyim",
+      experienceValue: EXPERIENCE,
       companies: "Şirket",
       sectors: "Sektör",
       projects: "Proje"
     },
     career: {
       heading: "Gerçek sistemlerde öğrenerek",
-      summary: { duration: "20+ ay", experience: "deneyim", companies: "şirket", sectors: "sektör", iot: "IoT" },
+      summary: { duration: `${EXPERIENCE} ay`, experience: "deneyim", companies: "şirket", sectors: "sektör", iot: "IoT" },
       sector: { fintech: "FinTech", backend: "Backend", defense: "Savunma", embedded: "IoT / Gömülü", mobile: "Mobil", ai: "Yapay Zeka" },
       impact: {
         gateway: "Spring Cloud Gateway ile merkezi API Gateway",
@@ -322,7 +337,7 @@ const languages = {
       skip: "Skip to main content",
       name: "Musa Kaan Altın",
       downloadCV: "Download CV",
-      experience: "20+ months of experience",
+      experience: `${EXPERIENCE} months of experience`,
       companies: "7 companies",
       companyStrip: "Companies I've worked with",
       scroll: "Scroll down",
@@ -360,13 +375,14 @@ const languages = {
     },
     proof: {
       experience: "Months of experience",
+      experienceValue: EXPERIENCE,
       companies: "Companies",
       sectors: "Sectors",
       projects: "Projects"
     },
     career: {
       heading: "Learning through real systems",
-      summary: { duration: "20+ months", experience: "of experience", companies: "companies", sectors: "sectors", iot: "IoT" },
+      summary: { duration: `${EXPERIENCE} months`, experience: "of experience", companies: "companies", sectors: "sectors", iot: "IoT" },
       sector: { fintech: "FinTech", backend: "Backend", defense: "Defense", embedded: "IoT / Embedded", mobile: "Mobile", ai: "Artificial Intelligence" },
       impact: {
         gateway: "Centralized API gateway with Spring Cloud Gateway",
