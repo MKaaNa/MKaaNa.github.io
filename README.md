@@ -24,4 +24,4 @@ Modern ve responsive kişisel portfolio websitesi.
 
 ## 📧 İletişim
 
-Email: mkaanaltin@gmail.com
+[LinkedIn](https://linkedin.com/in/mkaana) · sitedeki iletişim formu

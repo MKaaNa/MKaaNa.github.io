@@ -605,32 +605,6 @@ contactForm.addEventListener("submit", async event => {
   }
 });
 
-const copyButton = document.getElementById("copy-email");
-const copyLabel = copyButton.querySelector("[data-lang]");
-const copyStatus = document.getElementById("copy-status");
-const emailLink = document.querySelector(".contact-email");
-let copyTimer;
-copyButton.addEventListener("click", async () => {
-  clearTimeout(copyTimer);
-  try {
-    await navigator.clipboard.writeText(emailLink.textContent.trim());
-    setTranslatedText(copyLabel, "contact.copied");
-    setTranslatedText(copyStatus, "contact.copied");
-  } catch {
-    const range = document.createRange();
-    range.selectNodeContents(emailLink);
-    const selection = window.getSelection();
-    selection.removeAllRanges();
-    selection.addRange(range);
-    setTranslatedText(copyStatus, "contact.copyError");
-  }
-  copyTimer = setTimeout(() => {
-    setTranslatedText(copyLabel, "contact.copy");
-    copyStatus.removeAttribute("data-lang");
-    copyStatus.textContent = "";
-  }, 2500);
-});
-
 // Availability badge: shown only to visitors arriving from a tracked application link
 // (any utm_source, or a LinkedIn job post referrer). Direct, Google and LinkedIn
 // profile visitors never see it. Persists for the browser session.
