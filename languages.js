@@ -14,7 +14,7 @@ const EXPERIENCE = (() => {
 
 const languages = {
   tr: {
-    seoTitle: "Musa Kaan Altın | Full Stack Geliştirici | Java · Spring Boot · Angular · React",
+    seoTitle: "Kaan Altın | Full Stack Geliştirici | Java · Spring Boot · Angular · React",
     nav: {
       menu: "Mobil menü",
       label: "Ana navigasyon",
@@ -30,7 +30,7 @@ const languages = {
       description: "Spring Boot ile REST servisler, Angular ve React ile arayüzler geliştiriyorum. FinTech ve kurumsal projelerde çalıştım.",
       viewProjects: "Projelerimi gör",
       skip: "Ana içeriğe geç",
-      name: "Musa Kaan Altın",
+      name: "Kaan Altın",
       experience: `${EXPERIENCE} ay deneyim`,
       companies: "7 şirket",
       companyStrip: "Deneyim kazandığım şirketler",
@@ -312,7 +312,7 @@ const languages = {
     }
   },
   en: {
-    seoTitle: "Musa Kaan Altın | Full Stack Developer | Java · Spring Boot · Angular · React",
+    seoTitle: "Kaan Altın | Full Stack Developer | Java · Spring Boot · Angular · React",
     nav: {
       menu: "Mobile menu",
       label: "Main navigation",
@@ -328,7 +328,7 @@ const languages = {
       description: "I build REST services with Spring Boot and interfaces with Angular and React. I've worked on FinTech and enterprise projects.",
       viewProjects: "View My Projects",
       skip: "Skip to main content",
-      name: "Musa Kaan Altın",
+      name: "Kaan Altın",
       experience: `${EXPERIENCE} months of experience`,
       companies: "7 companies",
       companyStrip: "Companies I've worked with",

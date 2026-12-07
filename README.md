@@ -1,4 +1,4 @@
-# 💼 Musa Kaan Altın - Portfolio
+# 💼 Kaan Altın - Portfolio
 
 Modern ve responsive kişisel portfolio websitesi.
 
