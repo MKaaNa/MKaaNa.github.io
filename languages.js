@@ -14,7 +14,7 @@ const EXPERIENCE = (() => {
 
 const languages = {
   tr: {
-    seoTitle: "Musa Kaan Altın | Java Backend Geliştirici | Spring Boot | Microservices",
+    seoTitle: "Musa Kaan Altın | Full Stack Geliştirici | Java · Spring Boot · Angular · React",
     nav: {
       menu: "Mobil menü",
       label: "Ana navigasyon",
@@ -27,44 +27,38 @@ const languages = {
       language: "Dil seçenekleri"
     },
     hero: {
-      description: "Güvenli mikroservisler ve FinTech sistemleri geliştiriyorum. Spring Boot, Spring Security, JWT ve REST API ile ölçeklenebilir kurumsal çözümler üretiyorum.",
+      description: "Spring Boot ile REST servisler, Angular ve React ile arayüzler geliştiriyorum. FinTech ve kurumsal projelerde çalıştım.",
       viewProjects: "Projelerimi gör",
       skip: "Ana içeriğe geç",
       name: "Musa Kaan Altın",
-      downloadCV: "CV İndir",
       experience: `${EXPERIENCE} ay deneyim`,
       companies: "7 şirket",
       companyStrip: "Deneyim kazandığım şirketler",
       scroll: "Aşağı kaydır",
-      value: "Spring Boot ve mikroservislerle güvenli, ölçeklenebilir backend sistemleri geliştiriyorum.",
+      value: "Java ve Spring Boot ile backend, Angular ve React ile arayüz tarafında geliştirme yapıyorum.",
       availability: "Yeni fırsatlara açık",
       meta: {
-        level: "Junior",
-        workType: "Hibrit / Uzaktan"
+        level: "Junior"
       },
       contactMe: "İletişime geç"
-    },
-    cv: {
-      href: "assets/docs/CV_Musa_Kaan_Altin_TR.pdf",
-      download: "CV_Musa_Kaan_Altin_TR.pdf"
     },
     header: {
       darkTheme: "Koyu Temaya Geç",
       lightTheme: "Açık Temaya Geç"
     },
     about: {
-      heading: "Güvenli backend sistemleri kuruyor, her projede biraz daha derine iniyorum.",
-      intro1: "Merhaba, ben Kaan. Bilgisayar Mühendisliği mezunuyum. Java tabanlı kurumsal sistemlerde üretim ortamı deneyimine sahip bir Backend Geliştirici olarak çalışıyorum. Şu anda <strong>Başarı Mobile</strong>'da <strong>Spring Boot</strong> ve <strong>mikroservis</strong> mimarisiyle güvenli backend servisleri geliştiriyorum.",
-      intro2: "Güvenli backend servisleri, veri tutarlılığı, <strong>JWT</strong> tabanlı kimlik doğrulama ve yetkilendirme ile işlemsel sistemler üzerine çalıştım. Ziraat Teknoloji, FDN Soft, STM, Karel, Mobiliz ve Crypttech gibi firmalarda staj ve tam zamanlı deneyim edindim. <strong>FinTech</strong>, savunma sanayi ve <strong>IoT</strong> alanlarında uygulamalı tecrübe kazandım.",
-      intro3: "Analitik düşünen, veriye dayalı problem çözmeyi benimseyen ve ekip içinde iş birliğiyle çalışmaya uyum sağlayan bir yapıya sahibim. <strong>Mikroservis</strong> mimarileri, <strong>FinTech</strong> çözümleri ve ölçeklenebilir kritik iş uygulamalarında sorumluluk alarak gelişmeyi hedefliyorum.",
-      quote: "Güvenli servisler, tutarlı veri ve sürdürülebilir kod.",
+      heading: "Backend'den arayüze uçtan uca uygulamalar geliştiriyor, her projede yeni bir şey öğreniyorum.",
+      intro1: "Merhaba, ben Kaan. Bilgisayar Mühendisliği mezunuyum. Şu anda <strong>Başarı Mobile</strong>'da yazılım geliştirici olarak çalışıyorum; <strong>Spring Boot</strong> tabanlı servislerde ve arayüz tarafında geliştirme ve hata düzeltme yapıyorum.",
+      intro2: "Staj ve iş deneyimlerimde Ziraat Teknoloji, FDN Soft, STM, Karel, Mobiliz ve Crypttech'te çalıştım. <strong>Angular</strong> ve <strong>React</strong> arayüzlerini <strong>Spring Boot</strong> ve Node.js servisleriyle entegre ettim; <strong>JWT</strong> ile kimlik doğrulama ve PostgreSQL üzerinde veri tutarlılığı gibi konularda çalıştım. FinTech, savunma ve IoT projelerinde yer aldım.",
+      intro3: "Ekip içinde çalışmayı, kodu okunur tutmayı ve bilmediğim konuları sorarak öğrenmeyi seviyorum. Hem backend hem frontend tarafında kendimi geliştirmeye devam ediyorum.",
+      quote: "Okunabilir kod, tutarlı veri, kullanışlı arayüz.",
       approach: {
         title: "Geliştirme Yaklaşımım",
-        description: "Temiz kod, tasarım desenleri, katmanlı mimari ve güvenli servis iletişimine dikkat ederim."
+        description: "Okunabilir kod yazmaya, katmanlı yapıya ve servislerle arayüz arasındaki temiz iletişime dikkat ederim."
       },
       goal: {
-        title: "Bir Sonraki Hedefim",
-        description: "Mikroservis mimarileri, FinTech çözümleri ve ölçeklenebilir kritik iş uygulamalarında sorumluluk almak."
+        title: "Odaklandığım Alanlar",
+        description: "Backend ve frontend tarafında uçtan uca özellik geliştirmede kendimi derinleştirmek."
       },
       title: "Hakkımda"
     },
@@ -80,13 +74,12 @@ const languages = {
       summary: { duration: `${EXPERIENCE} ay`, experience: "deneyim", companies: "şirket", sectors: "sektör", iot: "IoT" },
       sector: { fintech: "FinTech", backend: "Backend", defense: "Savunma", embedded: "IoT / Gömülü", mobile: "Mobil", ai: "Yapay Zeka" },
       impact: {
-        gateway: "Spring Cloud Gateway ile merkezi API Gateway",
-        security: "JWT doğrulama ve multi-tenant kontrolü",
-        production: "Production ortamında özellik geliştirme, hata düzeltme ve sistem kararlılığı"
+        gateway: "Spring Boot ile mikroservis geliştirme",
+        security: "JWT tabanlı kimlik doğrulama",
+        production: "Arayüz geliştirme ve hata düzeltme"
       },
       details: "Detaylar",
       less: "Daralt",
-      downloadCV: "Tam CV'yi indir",
       fullTime: "Tam zamanlı",
       internship: "Staj",
       roles: "Kariyer rolleri",
@@ -105,7 +98,7 @@ const languages = {
         date: "Eki 2025 — Devam",
         position: "Yazılım Geliştirme Uzman Yardımcısı — Backend Geliştirici",
         company: "Başarı Mobile",
-        description: "Spring Cloud Gateway ile mikroservis mimarisinde merkezi API Gateway geliştirdim; JWT doğrulama, multi-tenant kontrolü ve backend servislerine routing süreçlerini yönettim. Production ortamında çalışan sistemlerde feature geliştirme, bugfix ve sistem kararlılığını artırmaya yönelik çalışmalar yürüttüm. Aktif olarak veri girişi olan canlı sistemlerde yazılım, arayüz geliştirme ile bugfix süreçlerinde görev alıyorum."
+        description: "Mikroservis mimarisindeki Spring Boot servislerinde ve arayüz tarafında geliştirme, hata düzeltme ve iyileştirme çalışmaları yapıyorum."
       },
       current: "Güncel",
       fdn: {
@@ -232,7 +225,7 @@ const languages = {
       queue: "Kuyruk",
       subtitle: "Projelerimde aktif olarak kullandığım teknolojiler",
       descriptions: {
-        backend: "Güvenli ve ölçeklenebilir servisler",
+        backend: "Güvenli REST servisleri",
         infra: "Veri, mesajlaşma ve geliştirme araçları",
         other: "Web, mobil ve makine öğrenmesi"
       },
@@ -319,7 +312,7 @@ const languages = {
     }
   },
   en: {
-    seoTitle: "Musa Kaan Altın | Java Backend Developer | Spring Boot | Microservices",
+    seoTitle: "Musa Kaan Altın | Full Stack Developer | Java · Spring Boot · Angular · React",
     nav: {
       menu: "Mobile menu",
       label: "Main navigation",
@@ -332,44 +325,38 @@ const languages = {
       language: "Language options"
     },
     hero: {
-      description: "Building secure microservices and FinTech systems. I build scalable enterprise solutions with Spring Boot, Spring Security, JWT and REST APIs.",
+      description: "I build REST services with Spring Boot and interfaces with Angular and React. I've worked on FinTech and enterprise projects.",
       viewProjects: "View My Projects",
       skip: "Skip to main content",
       name: "Musa Kaan Altın",
-      downloadCV: "Download CV",
       experience: `${EXPERIENCE} months of experience`,
       companies: "7 companies",
       companyStrip: "Companies I've worked with",
       scroll: "Scroll down",
-      value: "I build secure, scalable backend systems with Spring Boot and microservices.",
+      value: "I work on the backend with Java and Spring Boot, and on the frontend with Angular and React.",
       availability: "Open to new opportunities",
       meta: {
-        level: "Junior",
-        workType: "Hybrid / Remote"
+        level: "Junior"
       },
       contactMe: "Get in touch"
-    },
-    cv: {
-      href: "assets/docs/CV_Musa_Kaan_Altin_EN.pdf",
-      download: "CV_Musa_Kaan_Altin_EN.pdf"
     },
     header: {
       darkTheme: "Dark Mode",
       lightTheme: "Light Mode"
     },
     about: {
-      heading: "I build secure backend systems and go a little deeper with every project.",
-      intro1: "Hello, I'm Kaan. I'm a Computer Engineering graduate. I'm a Backend Developer with production experience in Java-based enterprise systems. I currently work at <strong>Başarı Mobile</strong> developing secure backend services with <strong>Spring Boot</strong> and <strong>microservice</strong> architecture.",
-      intro2: "I've worked on secure backend services, data consistency, <strong>JWT</strong>-based authentication and authorization, and transactional systems. I've gained internship and full-time experience at companies like Ziraat Teknoloji, FDN Soft, STM, Karel, Mobiliz and Crypttech. I have hands-on experience in <strong>FinTech</strong>, defense and <strong>IoT</strong>.",
-      intro3: "I'm analytical, data-driven in problem solving and collaborative in teams. I aim to take on responsibility in <strong>microservice</strong> architectures, <strong>FinTech</strong> solutions and scalable critical business applications.",
-      quote: "Secure services, consistent data, and maintainable code.",
+      heading: "I build applications end to end, from backend to UI, and learn something new with every project.",
+      intro1: "Hello, I'm Kaan. I'm a Computer Engineering graduate. I currently work as a software developer at <strong>Başarı Mobile</strong>, doing development and bug fixes on <strong>Spring Boot</strong> services and on the UI side.",
+      intro2: "Through internships and jobs I've worked at Ziraat Teknoloji, FDN Soft, STM, Karel, Mobiliz and Crypttech. I've integrated <strong>Angular</strong> and <strong>React</strong> interfaces with <strong>Spring Boot</strong> and Node.js services, and worked on topics like <strong>JWT</strong> authentication and data consistency on PostgreSQL. I've been part of FinTech, defense and IoT projects.",
+      intro3: "I enjoy working in a team, keeping code readable and learning by asking about what I don't know yet. I keep improving on both the backend and the frontend.",
+      quote: "Readable code, consistent data, usable interfaces.",
       approach: {
         title: "My Development Approach",
-        description: "I pay attention to clean code, design patterns, layered architecture and secure service communication."
+        description: "I focus on readable code, a layered structure and clean communication between services and the UI."
       },
       goal: {
-        title: "My Next Goal",
-        description: "To take on responsibility in microservice architectures, FinTech solutions and scalable critical business applications."
+        title: "What I'm Focusing On",
+        description: "Getting deeper at building features end to end, across backend and frontend."
       },
       title: "About"
     },
@@ -385,13 +372,12 @@ const languages = {
       summary: { duration: `${EXPERIENCE} months`, experience: "of experience", companies: "companies", sectors: "sectors", iot: "IoT" },
       sector: { fintech: "FinTech", backend: "Backend", defense: "Defense", embedded: "IoT / Embedded", mobile: "Mobile", ai: "Artificial Intelligence" },
       impact: {
-        gateway: "Centralized API gateway with Spring Cloud Gateway",
-        security: "JWT validation and multi-tenant routing",
-        production: "Feature development, bug fixes, and system stability in production"
+        gateway: "Microservice development with Spring Boot",
+        security: "JWT-based authentication",
+        production: "UI development and bug fixes"
       },
       details: "Details",
       less: "Show less",
-      downloadCV: "Download full CV",
       fullTime: "Full-time",
       internship: "Internship",
       roles: "Career roles",
@@ -410,7 +396,7 @@ const languages = {
         date: "Oct 2025 — Present",
         position: "Software Development Specialist Assistant — Backend Developer",
         company: "Başarı Mobile",
-        description: "Developed a centralized API Gateway using Spring Cloud Gateway within a microservice architecture; managed JWT validation, multi-tenant routing and backend service routing. Carried out feature development, bugfixes and system stability improvements on production systems. Currently involved in software development, UI development and bugfix processes on live systems with active data entry."
+        description: "I work on development, bug fixes and improvements in Spring Boot services within a microservice architecture, as well as on the UI side."
       },
       current: "Current",
       fdn: {
@@ -537,7 +523,7 @@ const languages = {
       queue: "Queue",
       subtitle: "Technologies I actively use in my projects",
       descriptions: {
-        backend: "Secure, scalable services",
+        backend: "Secure REST services",
         infra: "Data, messaging, and development tools",
         other: "Web, mobile, and machine learning"
       },

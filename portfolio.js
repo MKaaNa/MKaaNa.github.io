@@ -58,11 +58,6 @@ function updateLanguage(language) {
     element.placeholder = translate(element.dataset.langPlaceholder);
   });
 
-  const { href, download } = languages[language].cv;
-  document.querySelectorAll("[data-cv]").forEach(link => {
-    link.href = href;
-    if (link.hasAttribute("download")) link.download = download;
-  });
   languageButtons.forEach(button => {
     button.setAttribute("aria-pressed", String(button.dataset.langSwitch === language));
   });
