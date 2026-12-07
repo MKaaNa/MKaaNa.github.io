@@ -5,7 +5,7 @@
 
   // Each sketch only draws what the role description says. [tr, en] where the label differs.
   const roles = {
-    basari: ["#ff4d6d", [[["İstemci", "Client"]], [["API Gateway"]], [["Servis", "Service"], ["Servis", "Service"], ["Servis", "Service"]]], ["JWT", ["Tenant kontrolü", "Tenant check"], "Routing"]],
+    basari: ["#ff4d6d", [[["Arayüz", "UI"]], [["REST API"]], [["Servis", "Service"], ["Servis", "Service"], ["Veritabanı", "Database"]]], ["HTTP", "JWT", ["Veri", "Data"]]],
     fdn: ["#2fd4cf", [[["İstek", "Request"]], [["Yetkilendirme", "Authorization"]], [["Spring Boot"]], [["Servis", "Service"]]], [["Güvenli iletişim", "Secure calls"], ["Temiz kod", "Clean code"]]],
     ziraat1: ["#ff5a52", [[["Angular"], ["Flutter"]], [["Spring Boot REST"], ["Firebase"]], [["JWT"], ["Stripe"], ["PDF fatura", "PDF invoice"]]], [["30 seviye", "30 levels"], ["10 test kullanıcısı", "10 test users"]]],
     ziraat2: ["#ff5a52", [[["Angular"]], [["Express.js"]], [["PostgreSQL"]]], [["Rol bazlı yetki", "Role based access"], ["Veri tutarlılığı", "Data consistency"]]],
