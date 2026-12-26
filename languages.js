@@ -184,7 +184,9 @@ const languages = {
         description: "Spring Boot ve Angular ile geliştirilmiş, 4 adet REST API, JWT kimlik doğrulama ve rol bazlı yetkilendirme içeren full-stack otel rezervasyon uygulaması.",
         feature1: "Gerçek zamanlı rezervasyon",
         feature2: "Güvenli ödeme sistemi",
-        feature3: "Rol bazlı yetkilendirme"
+        feature3: "Rol bazlı yetkilendirme",
+        backendCode: "Backend kodu",
+        frontendCode: "Frontend kodu"
       },
       banking: {
         title: "Banking Web App",
@@ -212,7 +214,7 @@ const languages = {
       title: "Projeler"
     },
     skills: {
-      heading: "Her gün kullandığım teknolojiler",
+      heading: "Çalıştığım teknolojiler",
       architecture: "Sistem mimarisi",
       lanes: {
         client: "İstemci",
@@ -223,13 +225,12 @@ const languages = {
       },
       platform: "Platform",
       queue: "Kuyruk",
-      subtitle: "Projelerimde aktif olarak kullandığım teknolojiler",
+      subtitle: "Günlük işimde ağırlıklı olarak Java ve Spring Boot; diğerlerini projelerimde ve stajlarımda kullandım.",
       descriptions: {
         backend: "Güvenli REST servisleri",
         infra: "Veri, mesajlaşma ve geliştirme araçları",
         other: "Web, mobil ve makine öğrenmesi"
       },
-      daily: "Günlük kullanım",
       groups: {
         backend: "Backend Core",
         infra: "Data & Infrastructure",
@@ -482,7 +483,9 @@ const languages = {
         description: "Full-stack hotel reservation application with 4 REST APIs, JWT authentication and role-based authorization, built with Spring Boot and Angular.",
         feature1: "Real-time reservation",
         feature2: "Secure payment system",
-        feature3: "Role-based authorization"
+        feature3: "Role-based authorization",
+        backendCode: "Backend code",
+        frontendCode: "Frontend code"
       },
       banking: {
         title: "Banking Web App",
@@ -510,7 +513,7 @@ const languages = {
       title: "Projects"
     },
     skills: {
-      heading: "The stack I work with every day",
+      heading: "Technologies I work with",
       architecture: "System architecture",
       lanes: {
         client: "Client",
@@ -521,13 +524,12 @@ const languages = {
       },
       platform: "Platform",
       queue: "Queue",
-      subtitle: "Technologies I actively use in my projects",
+      subtitle: "Mainly Java and Spring Boot in my day-to-day work; the rest through projects and internships.",
       descriptions: {
         backend: "Secure REST services",
         infra: "Data, messaging, and development tools",
         other: "Web, mobile, and machine learning"
       },
-      daily: "Daily use",
       groups: {
         backend: "Backend Core",
         infra: "Data & Infrastructure",

@@ -75,10 +75,18 @@ languageButtons.forEach(button => {
   button.addEventListener("click", () => {
     updateLanguage(button.dataset.langSwitch);
     savePreference("language", currentLanguage);
+    // An explicit choice replaces the language requested by the link.
+    const url = new URL(location.href);
+    if (url.searchParams.has("lang")) {
+      url.searchParams.delete("lang");
+      history.replaceState(null, "", url);
+    }
   });
 });
 if (readPreference("theme") === "light") document.body.dataset.theme = "light";
-updateLanguage(readPreference("language") === "en" ? "en" : "tr");
+// A shared ?lang=en or ?lang=tr link takes priority over the saved choice.
+const linkedLanguage = new URLSearchParams(location.search).get("lang");
+updateLanguage((["tr", "en"].includes(linkedLanguage) ? linkedLanguage : readPreference("language")) === "en" ? "en" : "tr");
 
 // Fixed header, mobile sheet and section scroll-spy
 const header = document.querySelector(".site-header");
@@ -605,20 +613,18 @@ contactForm.addEventListener("submit", async event => {
   }
 });
 
-// Availability badge: shown only to visitors arriving from a tracked application link
-// (any utm_source, or a LinkedIn job post referrer). Direct, Google and LinkedIn
-// profile visitors never see it. Persists for the browser session.
+// Availability badge
 (function () {
   const badge = document.querySelector('.availability');
   if (!badge) return;
-  const KEY = 'portfolioApplicant';
+  const KEY = 'portfolioBadge';
   const ctx = window.GA4_TRAFFIC_CONTEXT || {};
-  let isApplicant = false;
+  let showBadge = false;
   try {
     if (ctx.utm_source || ctx.linkedInJobId) sessionStorage.setItem(KEY, '1');
-    isApplicant = sessionStorage.getItem(KEY) === '1';
+    showBadge = sessionStorage.getItem(KEY) === '1';
   } catch (e) {
-    isApplicant = Boolean(ctx.utm_source || ctx.linkedInJobId);
+    showBadge = Boolean(ctx.utm_source || ctx.linkedInJobId);
   }
-  badge.hidden = !isApplicant;
+  badge.hidden = !showBadge;
 })();
