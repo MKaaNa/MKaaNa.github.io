@@ -38,7 +38,7 @@ const languages = {
     about: {
       heading: "Backend'den arayüze, uçtan uca özellikler geliştiriyorum.",
       intro1: "Merhaba, ben Kaan. Bilgisayar Mühendisliği mezunuyum. Şu anda <strong>Başarı Mobile</strong>'da yazılım geliştirici olarak çalışıyorum; <strong>Spring Boot</strong> tabanlı servislerde ve arayüz tarafında geliştirme ve hata düzeltme yapıyorum.",
-      intro2: "Daha önce FDN Soft, Ziraat Teknoloji, STM, Karel, Mobiliz ve Crypttech'te staj yaptım. <strong>Angular</strong> ve <strong>React</strong> arayüzlerini <strong>Spring Boot</strong> ve Node.js servisleriyle entegre ettim; <strong>JWT</strong> ile kimlik doğrulama ve PostgreSQL üzerinde veri tutarlılığı gibi konularda çalıştım. FinTech, savunma ve IoT projelerinde yer aldım.",
+      intro2: "Daha önce FDN Soft, Ziraat Teknoloji, STM, Karel, Mobiliz ve Crypttech'te staj yaptım. <strong>Angular</strong> ve <strong>React</strong> arayüzlerini <strong>Spring Boot</strong> ve Node.js servisleriyle entegre ettim; <strong>JWT</strong> ile kimlik doğrulama ve PostgreSQL üzerinde veri tutarlılığı gibi konularda çalıştım. Bankacılık, savunma ve IoT projelerinde yer aldım.",
       intro3: "Ekip içinde çalışmayı, kodu okunur tutmayı ve yeni konuları projede uygulayarak öğrenmeyi seviyorum.",
       quote: "Okunabilir kod, tutarlı veri, kullanışlı arayüz.",
       approach: {
@@ -61,7 +61,7 @@ const languages = {
     },
     career: {
       heading: "7 stajdan tam zamanlı role",
-      summary: { duration: `${FULL_TIME_MONTHS} ay`, experience: "tam zamanlı", internships: "staj", companies: "şirket", sectors: "sektör", iot: "IoT" },
+      summary: { duration: `${FULL_TIME_MONTHS} ay`, experience: "tam zamanlı", internships: "staj", companies: "şirket", sectors: "sektör", banking: "Bankacılık", iot: "IoT" },
       sector: { fintech: "FinTech", backend: "Backend", defense: "Savunma", embedded: "IoT / Gömülü", mobile: "Mobil", ai: "Yapay Zeka" },
       impact: {
         gateway: "Spring Boot ile mikroservis geliştirme",
@@ -336,7 +336,7 @@ const languages = {
     about: {
       heading: "I build features end to end, from backend to UI.",
       intro1: "Hello, I'm Kaan. I'm a Computer Engineering graduate. I currently work as a software developer at <strong>Başarı Mobile</strong>, doing development and bug fixes on <strong>Spring Boot</strong> services and on the UI side.",
-      intro2: "Before that I interned at FDN Soft, Ziraat Teknoloji, STM, Karel, Mobiliz and Crypttech. I've integrated <strong>Angular</strong> and <strong>React</strong> interfaces with <strong>Spring Boot</strong> and Node.js services, and worked on topics like <strong>JWT</strong> authentication and data consistency on PostgreSQL. I've been part of FinTech, defense and IoT projects.",
+      intro2: "Before that I interned at FDN Soft, Ziraat Teknoloji, STM, Karel, Mobiliz and Crypttech. I've integrated <strong>Angular</strong> and <strong>React</strong> interfaces with <strong>Spring Boot</strong> and Node.js services, and worked on topics like <strong>JWT</strong> authentication and data consistency on PostgreSQL. I've been part of banking, defense and IoT projects.",
       intro3: "I enjoy working in a team, keeping code readable and learning new topics by applying them in projects.",
       quote: "Readable code, consistent data, usable interfaces.",
       approach: {
@@ -359,7 +359,7 @@ const languages = {
     },
     career: {
       heading: "From 7 internships to a full-time role",
-      summary: { duration: `${FULL_TIME_MONTHS} months`, experience: "full-time", internships: "internships", companies: "companies", sectors: "sectors", iot: "IoT" },
+      summary: { duration: `${FULL_TIME_MONTHS} months`, experience: "full-time", internships: "internships", companies: "companies", sectors: "sectors", banking: "Banking", iot: "IoT" },
       sector: { fintech: "FinTech", backend: "Backend", defense: "Defense", embedded: "IoT / Embedded", mobile: "Mobile", ai: "Artificial Intelligence" },
       impact: {
         gateway: "Microservice development with Spring Boot",
