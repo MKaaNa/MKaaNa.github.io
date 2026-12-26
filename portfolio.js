@@ -613,7 +613,7 @@ contactForm.addEventListener("submit", async event => {
   }
 });
 
-// Availability badge
+// Availability badge and CV request
 (function () {
   const badge = document.querySelector('.availability');
   if (!badge) return;
@@ -626,5 +626,5 @@ contactForm.addEventListener("submit", async event => {
   } catch (e) {
     showBadge = Boolean(ctx.utm_source || ctx.linkedInJobId);
   }
-  badge.hidden = !showBadge;
+  document.querySelectorAll('.availability, [data-request-cv], [data-topic="cv"]').forEach(element => { element.hidden = !showBadge; });
 })();

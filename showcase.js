@@ -85,9 +85,16 @@
 
 (function () {
   const subject = document.getElementById("subject");
+  const message = document.getElementById("message");
+  const cvTopic = document.querySelector('[data-topic="cv"]');
+  const isTemplate = () => Object.values(languages).some(language => language.contact.cvMessage === message.value);
   document.querySelectorAll(".topic-chips button").forEach(button => button.addEventListener("click", () => {
     subject.value = button.textContent.trim();
     subject.dispatchEvent(new Event("input", { bubbles: true }));
     button.parentElement.querySelectorAll("button").forEach(other => other.setAttribute("aria-pressed", String(other === button)));
+    // Offer a ready CV request, but never overwrite what the visitor typed.
+    if (button === cvTopic && (!message.value.trim() || isTemplate())) message.value = translate("contact.cvMessage");
+    else if (button !== cvTopic && isTemplate()) message.value = "";
   }));
+  document.querySelector("[data-request-cv]").addEventListener("click", () => cvTopic.click());
 })();

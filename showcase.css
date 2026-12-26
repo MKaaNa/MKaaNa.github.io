@@ -130,7 +130,7 @@
   html.paged .contact .form-card { padding: 18px; gap: 10px; }
   html.paged .contact #contact-form { gap: 8px; }
   html.paged .contact #contact-form :is(input, textarea) { padding-block: 8px; }
-  html.paged .contact #contact-form textarea { min-height: 64px; height: 64px; }
+  html.paged .contact #contact-form textarea { min-height: 124px; height: 124px; }
   html.paged .contact #submit-btn { padding-block: 10px; }
 }
 

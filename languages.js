@@ -1,16 +1,11 @@
-const EXPERIENCE = (() => {
-  const worked = new Set();
-  const add = (from, to) => {
-    const d = new Date(from[0], from[1] - 1);
-    const end = new Date(to[0], to[1] - 1);
-    for (; d <= end; d.setMonth(d.getMonth() + 1)) worked.add(d.getFullYear() * 12 + d.getMonth());
-  };
+// Full-time experience in years, rounded to the nearest half. Internships are listed separately.
+const FULL_TIME_YEARS = (() => {
   const now = new Date();
-  [[[2022, 6], [2022, 8]], [[2023, 1], [2023, 2]], [[2023, 6], [2023, 7]], [[2024, 1], [2024, 2]],
-   [[2024, 7], [2024, 8]], [[2025, 1], [2025, 6]], [[2025, 6], [2025, 7]],
-   [[2025, 10], [now.getFullYear(), now.getMonth() + 1]]].forEach(([from, to]) => add(from, to));
-  return `${Math.floor(worked.size / 5) * 5}+`;
+  const periods = [[[2025, 6], [2025, 7]], [[2025, 10], [now.getFullYear(), now.getMonth() + 1]]];
+  const months = periods.reduce((sum, [from, to]) => sum + (to[0] - from[0]) * 12 + to[1] - from[1] + 1, 0);
+  return Math.round(months / 6) / 2;
 })();
+const FULL_TIME_TR = String(FULL_TIME_YEARS).replace(".", ",");
 
 const languages = {
   tr: {
@@ -27,19 +22,17 @@ const languages = {
       language: "Dil seçenekleri"
     },
     hero: {
-      description: "Spring Boot ile REST servisler, Angular ve React ile arayüzler geliştiriyorum. FinTech ve kurumsal projelerde çalıştım.",
+      description: "Spring Boot ile REST servisler, Angular ve React ile arayüzler geliştiriyorum. Şu anda Başarı Mobile'da çalışıyorum; öncesinde bankacılık ve savunma sektörlerinde staj yaptım.",
       viewProjects: "Projelerimi gör",
       skip: "Ana içeriğe geç",
       name: "Kaan Altın",
-      experience: `${EXPERIENCE} ay deneyim`,
-      companies: "7 şirket",
+      experience: `Yaklaşık ${FULL_TIME_TR} yıl tam zamanlı + 6 staj`,
+      degree: "Bilgisayar Mühendisliği mezunu",
+      requestCV: "CV iste",
       companyStrip: "Deneyim kazandığım şirketler",
       scroll: "Aşağı kaydır",
       value: "Java ve Spring Boot ile backend, Angular ve React ile arayüz tarafında geliştirme yapıyorum.",
       availability: "Yeni fırsatlara açık",
-      meta: {
-        level: "Junior"
-      },
       contactMe: "İletişime geç"
     },
     header: {
@@ -47,10 +40,10 @@ const languages = {
       lightTheme: "Açık Temaya Geç"
     },
     about: {
-      heading: "Backend'den arayüze uçtan uca uygulamalar geliştiriyor, her projede yeni bir şey öğreniyorum.",
+      heading: "Backend'den arayüze, uçtan uca özellikler geliştiriyorum.",
       intro1: "Merhaba, ben Kaan. Bilgisayar Mühendisliği mezunuyum. Şu anda <strong>Başarı Mobile</strong>'da yazılım geliştirici olarak çalışıyorum; <strong>Spring Boot</strong> tabanlı servislerde ve arayüz tarafında geliştirme ve hata düzeltme yapıyorum.",
-      intro2: "Staj ve iş deneyimlerimde Ziraat Teknoloji, FDN Soft, STM, Karel, Mobiliz ve Crypttech'te çalıştım. <strong>Angular</strong> ve <strong>React</strong> arayüzlerini <strong>Spring Boot</strong> ve Node.js servisleriyle entegre ettim; <strong>JWT</strong> ile kimlik doğrulama ve PostgreSQL üzerinde veri tutarlılığı gibi konularda çalıştım. FinTech, savunma ve IoT projelerinde yer aldım.",
-      intro3: "Ekip içinde çalışmayı, kodu okunur tutmayı ve bilmediğim konuları sorarak öğrenmeyi seviyorum. Hem backend hem frontend tarafında kendimi geliştirmeye devam ediyorum.",
+      intro2: "Daha önce FDN Soft'ta backend geliştirici olarak çalıştım; Ziraat Teknoloji, STM, Karel, Mobiliz ve Crypttech'te staj yaptım. <strong>Angular</strong> ve <strong>React</strong> arayüzlerini <strong>Spring Boot</strong> ve Node.js servisleriyle entegre ettim; <strong>JWT</strong> ile kimlik doğrulama ve PostgreSQL üzerinde veri tutarlılığı gibi konularda çalıştım. FinTech, savunma ve IoT projelerinde yer aldım.",
+      intro3: "Ekip içinde çalışmayı, kodu okunur tutmayı ve yeni konuları projede uygulayarak öğrenmeyi seviyorum.",
       quote: "Okunabilir kod, tutarlı veri, kullanışlı arayüz.",
       approach: {
         title: "Geliştirme Yaklaşımım",
@@ -63,15 +56,16 @@ const languages = {
       title: "Hakkımda"
     },
     proof: {
-      experience: "Ay deneyim",
-      experienceValue: EXPERIENCE,
+      experience: "Yıl tam zamanlı (yaklaşık)",
+      experienceValue: FULL_TIME_TR,
+      internships: "Staj",
       companies: "Şirket",
       sectors: "Sektör",
       projects: "Proje"
     },
     career: {
-      heading: "Gerçek sistemlerde öğrenerek",
-      summary: { duration: `${EXPERIENCE} ay`, experience: "deneyim", companies: "şirket", sectors: "sektör", iot: "IoT" },
+      heading: "6 stajdan tam zamanlı role",
+      summary: { duration: `~${FULL_TIME_TR} yıl`, experience: "tam zamanlı", internships: "staj", companies: "şirket", sectors: "sektör", iot: "IoT" },
       sector: { fintech: "FinTech", backend: "Backend", defense: "Savunma", embedded: "IoT / Gömülü", mobile: "Mobil", ai: "Yapay Zeka" },
       impact: {
         gateway: "Spring Boot ile mikroservis geliştirme",
@@ -274,7 +268,8 @@ const languages = {
       title: "Yazılar"
     },
     contact: {
-      topic: { project: "Yeni proje", collab: "İş birliği", chat: "Teknoloji sohbeti" },
+      cvMessage: "Merhaba Kaan, CV'nizi paylaşabilir misiniz?\n\nŞirket: \nPozisyon: ",
+      topic: { cv: "CV talebi", project: "Yeni proje", collab: "İş birliği", chat: "Teknoloji sohbeti" },
       copied: "Kopyalandı",
       copyError: "E-posta adresi kopyalanamadı.",
       form: {
@@ -326,19 +321,17 @@ const languages = {
       language: "Language options"
     },
     hero: {
-      description: "I build REST services with Spring Boot and interfaces with Angular and React. I've worked on FinTech and enterprise projects.",
+      description: "I build REST services with Spring Boot and interfaces with Angular and React. I currently work at Başarı Mobile, after internships in banking and defense.",
       viewProjects: "View My Projects",
       skip: "Skip to main content",
       name: "Kaan Altın",
-      experience: `${EXPERIENCE} months of experience`,
-      companies: "7 companies",
+      experience: `About ${FULL_TIME_YEARS} years full-time + 6 internships`,
+      degree: "Computer Engineering graduate",
+      requestCV: "Request CV",
       companyStrip: "Companies I've worked with",
       scroll: "Scroll down",
       value: "I work on the backend with Java and Spring Boot, and on the frontend with Angular and React.",
       availability: "Open to new opportunities",
-      meta: {
-        level: "Junior"
-      },
       contactMe: "Get in touch"
     },
     header: {
@@ -346,10 +339,10 @@ const languages = {
       lightTheme: "Light Mode"
     },
     about: {
-      heading: "I build applications end to end, from backend to UI, and learn something new with every project.",
+      heading: "I build features end to end, from backend to UI.",
       intro1: "Hello, I'm Kaan. I'm a Computer Engineering graduate. I currently work as a software developer at <strong>Başarı Mobile</strong>, doing development and bug fixes on <strong>Spring Boot</strong> services and on the UI side.",
-      intro2: "Through internships and jobs I've worked at Ziraat Teknoloji, FDN Soft, STM, Karel, Mobiliz and Crypttech. I've integrated <strong>Angular</strong> and <strong>React</strong> interfaces with <strong>Spring Boot</strong> and Node.js services, and worked on topics like <strong>JWT</strong> authentication and data consistency on PostgreSQL. I've been part of FinTech, defense and IoT projects.",
-      intro3: "I enjoy working in a team, keeping code readable and learning by asking about what I don't know yet. I keep improving on both the backend and the frontend.",
+      intro2: "Before that I worked as a backend developer at FDN Soft and interned at Ziraat Teknoloji, STM, Karel, Mobiliz and Crypttech. I've integrated <strong>Angular</strong> and <strong>React</strong> interfaces with <strong>Spring Boot</strong> and Node.js services, and worked on topics like <strong>JWT</strong> authentication and data consistency on PostgreSQL. I've been part of FinTech, defense and IoT projects.",
+      intro3: "I enjoy working in a team, keeping code readable and learning new topics by applying them in projects.",
       quote: "Readable code, consistent data, usable interfaces.",
       approach: {
         title: "My Development Approach",
@@ -362,15 +355,16 @@ const languages = {
       title: "About"
     },
     proof: {
-      experience: "Months of experience",
-      experienceValue: EXPERIENCE,
+      experience: "Years full-time (approx.)",
+      experienceValue: String(FULL_TIME_YEARS),
+      internships: "Internships",
       companies: "Companies",
       sectors: "Sectors",
       projects: "Projects"
     },
     career: {
-      heading: "Learning through real systems",
-      summary: { duration: `${EXPERIENCE} months`, experience: "of experience", companies: "companies", sectors: "sectors", iot: "IoT" },
+      heading: "From 6 internships to a full-time role",
+      summary: { duration: `~${FULL_TIME_YEARS} years`, experience: "full-time", internships: "internships", companies: "companies", sectors: "sectors", iot: "IoT" },
       sector: { fintech: "FinTech", backend: "Backend", defense: "Defense", embedded: "IoT / Embedded", mobile: "Mobile", ai: "Artificial Intelligence" },
       impact: {
         gateway: "Microservice development with Spring Boot",
@@ -573,7 +567,8 @@ const languages = {
       title: "Articles"
     },
     contact: {
-      topic: { project: "New project", collab: "Collaboration", chat: "Tech chat" },
+      cvMessage: "Hi Kaan, could you share your CV?\n\nCompany: \nPosition: ",
+      topic: { cv: "CV request", project: "New project", collab: "Collaboration", chat: "Tech chat" },
       copied: "Copied",
       copyError: "The email address could not be copied.",
       form: {
