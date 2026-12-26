@@ -613,18 +613,16 @@ contactForm.addEventListener("submit", async event => {
   }
 });
 
-// Availability badge and CV request
+// CV request
 (function () {
-  const badge = document.querySelector('.availability');
-  if (!badge) return;
-  const KEY = 'portfolioBadge';
+  const KEY = 'portfolioRequest';
   const ctx = window.GA4_TRAFFIC_CONTEXT || {};
-  let showBadge = false;
+  let showRequest = false;
   try {
     if (ctx.utm_source || ctx.linkedInJobId) sessionStorage.setItem(KEY, '1');
-    showBadge = sessionStorage.getItem(KEY) === '1';
+    showRequest = sessionStorage.getItem(KEY) === '1';
   } catch (e) {
-    showBadge = Boolean(ctx.utm_source || ctx.linkedInJobId);
+    showRequest = Boolean(ctx.utm_source || ctx.linkedInJobId);
   }
-  document.querySelectorAll('.availability, [data-request-cv], [data-topic="cv"]').forEach(element => { element.hidden = !showBadge; });
+  document.querySelectorAll('[data-request-cv], [data-topic="cv"]').forEach(element => { element.hidden = !showRequest; });
 })();

@@ -32,7 +32,6 @@ const languages = {
       companyStrip: "Deneyim kazandığım şirketler",
       scroll: "Aşağı kaydır",
       value: "Java ve Spring Boot ile backend, Angular ve React ile arayüz tarafında geliştirme yapıyorum.",
-      availability: "Yeni fırsatlara açık",
       contactMe: "İletişime geç"
     },
     header: {
@@ -331,7 +330,6 @@ const languages = {
       companyStrip: "Companies I've worked with",
       scroll: "Scroll down",
       value: "I work on the backend with Java and Spring Boot, and on the frontend with Angular and React.",
-      availability: "Open to new opportunities",
       contactMe: "Get in touch"
     },
     header: {
