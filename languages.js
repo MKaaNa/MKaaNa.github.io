@@ -1,11 +1,8 @@
-// Full-time experience in years, rounded to the nearest half. Internships are listed separately.
-const FULL_TIME_YEARS = (() => {
+// Months in the current full-time job, including its first month (October 2025). Internships are listed separately.
+const FULL_TIME_MONTHS = (() => {
   const now = new Date();
-  const periods = [[[2025, 6], [2025, 7]], [[2025, 10], [now.getFullYear(), now.getMonth() + 1]]];
-  const months = periods.reduce((sum, [from, to]) => sum + (to[0] - from[0]) * 12 + to[1] - from[1] + 1, 0);
-  return Math.round(months / 6) / 2;
+  return (now.getFullYear() - 2025) * 12 + now.getMonth() - 9 + 1;
 })();
-const FULL_TIME_TR = String(FULL_TIME_YEARS).replace(".", ",");
 
 const languages = {
   tr: {
@@ -26,7 +23,7 @@ const languages = {
       viewProjects: "Projelerimi gör",
       skip: "Ana içeriğe geç",
       name: "Kaan Altın",
-      experience: `Yaklaşık ${FULL_TIME_TR} yıl tam zamanlı + 6 staj`,
+      experience: `${FULL_TIME_MONTHS} ay tam zamanlı + 7 staj`,
       degree: "Bilgisayar Mühendisliği mezunu",
       requestCV: "CV iste",
       companyStrip: "Deneyim kazandığım şirketler",
@@ -41,7 +38,7 @@ const languages = {
     about: {
       heading: "Backend'den arayüze, uçtan uca özellikler geliştiriyorum.",
       intro1: "Merhaba, ben Kaan. Bilgisayar Mühendisliği mezunuyum. Şu anda <strong>Başarı Mobile</strong>'da yazılım geliştirici olarak çalışıyorum; <strong>Spring Boot</strong> tabanlı servislerde ve arayüz tarafında geliştirme ve hata düzeltme yapıyorum.",
-      intro2: "Daha önce FDN Soft'ta backend geliştirici olarak çalıştım; Ziraat Teknoloji, STM, Karel, Mobiliz ve Crypttech'te staj yaptım. <strong>Angular</strong> ve <strong>React</strong> arayüzlerini <strong>Spring Boot</strong> ve Node.js servisleriyle entegre ettim; <strong>JWT</strong> ile kimlik doğrulama ve PostgreSQL üzerinde veri tutarlılığı gibi konularda çalıştım. FinTech, savunma ve IoT projelerinde yer aldım.",
+      intro2: "Daha önce FDN Soft, Ziraat Teknoloji, STM, Karel, Mobiliz ve Crypttech'te staj yaptım. <strong>Angular</strong> ve <strong>React</strong> arayüzlerini <strong>Spring Boot</strong> ve Node.js servisleriyle entegre ettim; <strong>JWT</strong> ile kimlik doğrulama ve PostgreSQL üzerinde veri tutarlılığı gibi konularda çalıştım. FinTech, savunma ve IoT projelerinde yer aldım.",
       intro3: "Ekip içinde çalışmayı, kodu okunur tutmayı ve yeni konuları projede uygulayarak öğrenmeyi seviyorum.",
       quote: "Okunabilir kod, tutarlı veri, kullanışlı arayüz.",
       approach: {
@@ -55,16 +52,16 @@ const languages = {
       title: "Hakkımda"
     },
     proof: {
-      experience: "Yıl tam zamanlı (yaklaşık)",
-      experienceValue: FULL_TIME_TR,
+      experience: "Ay tam zamanlı",
+      experienceValue: String(FULL_TIME_MONTHS),
       internships: "Staj",
       companies: "Şirket",
       sectors: "Sektör",
       projects: "Proje"
     },
     career: {
-      heading: "6 stajdan tam zamanlı role",
-      summary: { duration: `~${FULL_TIME_TR} yıl`, experience: "tam zamanlı", internships: "staj", companies: "şirket", sectors: "sektör", iot: "IoT" },
+      heading: "7 stajdan tam zamanlı role",
+      summary: { duration: `${FULL_TIME_MONTHS} ay`, experience: "tam zamanlı", internships: "staj", companies: "şirket", sectors: "sektör", iot: "IoT" },
       sector: { fintech: "FinTech", backend: "Backend", defense: "Savunma", embedded: "IoT / Gömülü", mobile: "Mobil", ai: "Yapay Zeka" },
       impact: {
         gateway: "Spring Boot ile mikroservis geliştirme",
@@ -98,7 +95,7 @@ const languages = {
         impact1: "Spring Boot mikroservisinde yetkilendirme ve güvenli servis iletişimi",
         impact2: "Okunabilirlik ve sürdürülebilirlik için Java kodunun düzenlenmesi",
         date: "Haz 2025 — Tem 2025",
-        position: "Java Backend Geliştirici",
+        position: "Java Backend Geliştirici Stajyeri",
         company: "FDN Soft",
         description: "Yetkilendirme yapıları ve güvenli servis iletişimi içeren 1 adet Spring Boot mikroservisinde backend geliştirme süreçlerine katkı sağladım. Mevcut Java kodlarının düzenlenmesi, okunabilirliğinin artırılması ve sürdürülebilirliğinin iyileştirilmesi üzerine çalıştım."
       },
@@ -324,7 +321,7 @@ const languages = {
       viewProjects: "View My Projects",
       skip: "Skip to main content",
       name: "Kaan Altın",
-      experience: `About ${FULL_TIME_YEARS} years full-time + 6 internships`,
+      experience: `${FULL_TIME_MONTHS} months full-time + 7 internships`,
       degree: "Computer Engineering graduate",
       requestCV: "Request CV",
       companyStrip: "Companies I've worked with",
@@ -339,7 +336,7 @@ const languages = {
     about: {
       heading: "I build features end to end, from backend to UI.",
       intro1: "Hello, I'm Kaan. I'm a Computer Engineering graduate. I currently work as a software developer at <strong>Başarı Mobile</strong>, doing development and bug fixes on <strong>Spring Boot</strong> services and on the UI side.",
-      intro2: "Before that I worked as a backend developer at FDN Soft and interned at Ziraat Teknoloji, STM, Karel, Mobiliz and Crypttech. I've integrated <strong>Angular</strong> and <strong>React</strong> interfaces with <strong>Spring Boot</strong> and Node.js services, and worked on topics like <strong>JWT</strong> authentication and data consistency on PostgreSQL. I've been part of FinTech, defense and IoT projects.",
+      intro2: "Before that I interned at FDN Soft, Ziraat Teknoloji, STM, Karel, Mobiliz and Crypttech. I've integrated <strong>Angular</strong> and <strong>React</strong> interfaces with <strong>Spring Boot</strong> and Node.js services, and worked on topics like <strong>JWT</strong> authentication and data consistency on PostgreSQL. I've been part of FinTech, defense and IoT projects.",
       intro3: "I enjoy working in a team, keeping code readable and learning new topics by applying them in projects.",
       quote: "Readable code, consistent data, usable interfaces.",
       approach: {
@@ -353,16 +350,16 @@ const languages = {
       title: "About"
     },
     proof: {
-      experience: "Years full-time (approx.)",
-      experienceValue: String(FULL_TIME_YEARS),
+      experience: "Months full-time",
+      experienceValue: String(FULL_TIME_MONTHS),
       internships: "Internships",
       companies: "Companies",
       sectors: "Sectors",
       projects: "Projects"
     },
     career: {
-      heading: "From 6 internships to a full-time role",
-      summary: { duration: `~${FULL_TIME_YEARS} years`, experience: "full-time", internships: "internships", companies: "companies", sectors: "sectors", iot: "IoT" },
+      heading: "From 7 internships to a full-time role",
+      summary: { duration: `${FULL_TIME_MONTHS} months`, experience: "full-time", internships: "internships", companies: "companies", sectors: "sectors", iot: "IoT" },
       sector: { fintech: "FinTech", backend: "Backend", defense: "Defense", embedded: "IoT / Embedded", mobile: "Mobile", ai: "Artificial Intelligence" },
       impact: {
         gateway: "Microservice development with Spring Boot",
@@ -383,7 +380,7 @@ const languages = {
       ml: "Machine Learning",
       serial: "Serial Communication",
       sensor: "Sensor Integration",
-      subtitle: "Professional experience gained at 7 different companies through internships and full-time roles",
+      subtitle: "Professional experience gained at 7 different companies through internships and a full-time role",
       basari: {
         shortPosition: "Backend Developer",
         date: "Oct 2025 — Present",
@@ -396,7 +393,7 @@ const languages = {
         impact1: "Authorization and secure service communication in a Spring Boot microservice",
         impact2: "Java refactoring for readability and maintainability",
         date: "Jun 2025 — Jul 2025",
-        position: "Java Backend Developer",
+        position: "Java Backend Developer Intern",
         company: "FDN Soft",
         description: "I contributed to backend development on one Spring Boot microservice with authorization and secure service communication. I worked on refactoring existing Java code to improve readability and maintainability."
       },
