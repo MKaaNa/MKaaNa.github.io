@@ -137,3 +137,9 @@
 /* Drawn covers are labelled so nobody takes them for screenshots */
 .project-thumbnail:has(img[src*="/art-"])::after { content: "Temsili görsel"; position: absolute; z-index: 2; left: 12px; bottom: 12px; padding: 5px 10px; border-radius: 99px; background: rgba(5, 9, 20, .78); color: #eef2fc; font: 500 .6875rem "JetBrains Mono", monospace; }
 html[lang^="en"] .project-thumbnail:has(img[src*="/art-"])::after { content: "Illustration"; }
+
+/* Visitors who ask their system for less motion get a still page. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

@@ -93,7 +93,7 @@ const header = document.querySelector(".site-header");
 const menu = document.getElementById("mobile-menu");
 const menuToggle = header.querySelector(".menu-toggle");
 const desktop = matchMedia("(min-width: 1024px)");
-const reducedMotion = matchMedia("not all") // animations run regardless of the OS reduced-motion setting (owner decision);
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const hero = document.getElementById("giris");
 const portrait = hero.querySelector(".hero-portrait");
 const pageContent = document.querySelectorAll("main, .footer, .skip-link");
@@ -474,7 +474,6 @@ document.querySelectorAll(".project-thumbnail img").forEach(image => {
     .map(node => [node.dataset.tech, node]));
   const lanes = [...map.querySelectorAll("[data-lane]")];
   const mobile = matchMedia("(width < 900px)");
-  const reducedMotion = matchMedia("not all") // animations run regardless of the OS reduced-motion setting (owner decision);
   const routes = [
     ["angular", "gateway"], ["react", "gateway"], ["vue", "gateway"], ["flutter", "gateway"],
     ["gateway", "boot"], ["gateway", "microservices"], ["gateway", "rest"], ["gateway", "nodejs"],

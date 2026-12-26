@@ -72,7 +72,7 @@
   setInterval(() => {
     const now = performance.now(), delta = Math.min(now - last, 200);
     last = now;
-    if (done || held || !visible || document.hidden) return;
+    if (done || held || !visible || document.hidden || reducedMotion.matches) return;
     const current = tabs.findIndex(tab => tab.getAttribute("aria-selected") === "true");
     elapsed += delta;
     tabs[current].style.setProperty("--tour", Math.min(1, elapsed / 6000).toFixed(3));

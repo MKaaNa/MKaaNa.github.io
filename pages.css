@@ -1,5 +1,5 @@
 /* ---------- One section = one screen ---------- */
-html.paged { scroll-behavior: auto; }
+html.paged { scroll-padding-top: 0; }
 html.paged main > section { display: flex; flex-direction: column; justify-content: center; min-height: 0; height: 100svh; margin: 0; padding-block: var(--nav-height, 64px) 0; overflow: hidden; }
 html.paged main > section:not(.hero) > .container { flex: none; margin: 0 auto; }
 html.paged .hero { display: grid; justify-content: stretch; grid-template-rows: 1fr auto; }
